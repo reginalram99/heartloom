@@ -187,6 +187,36 @@ footer .links{display:flex;flex-wrap:wrap;gap:12px 36px;justify-content:center;f
 footer .links a{text-decoration:none;color:var(--muted)}
 footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);letter-spacing:.04em}
 
+
+/* occasions marquee */
+.marquee{overflow:hidden;background:var(--bone);border-bottom:1px solid var(--rule);padding:30px 0;position:relative}
+.marquee::before,.marquee::after{content:"";position:absolute;top:0;bottom:0;width:120px;z-index:2;pointer-events:none}
+.marquee::before{left:0;background:linear-gradient(90deg,var(--bone),rgba(244,239,230,0))}
+.marquee::after{right:0;background:linear-gradient(270deg,var(--bone),rgba(244,239,230,0))}
+.marquee .track{display:flex;width:max-content;animation:hl-marquee 80s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.marquee ul{display:flex;align-items:center;list-style:none;margin:0;padding:0}
+.marquee li{font-family:var(--serif);font-style:italic;font-weight:300;font-size:30px;white-space:nowrap;display:flex;align-items:center}
+.marquee li::after{content:"✦";font-style:normal;font-size:11px;color:var(--pewter);margin:0 34px}
+.marquee .label{position:absolute;left:40px;top:-11px;background:var(--bone);padding:0 12px;z-index:3}
+@keyframes hl-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.marquee .track{animation:none;width:auto;flex-wrap:wrap;justify-content:center;padding:0 24px}.marquee ul+ul{display:none}.marquee ul{flex-wrap:wrap;justify-content:center;row-gap:10px}}
+
+/* waitlist */
+.wl{margin-top:8px;display:grid;gap:14px;max-width:520px}
+.wl .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.wl input,.wl select{width:100%;font:inherit;font-size:16px;font-weight:300;color:var(--bone);background:transparent;border:0;border-bottom:1px solid rgba(244,239,230,.45);padding:14px 2px;border-radius:0;-webkit-appearance:none;appearance:none}
+.wl select{background-image:linear-gradient(45deg,transparent 50%,#C9C6BE 50%),linear-gradient(135deg,#C9C6BE 50%,transparent 50%);background-position:calc(100% - 14px) 50%,calc(100% - 9px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.wl select option{color:var(--ink)}
+.wl input::placeholder{color:#A9A69F}
+.wl input:focus,.wl select:focus{outline:none;border-bottom-color:var(--bone)}
+.wl button{margin-top:18px;justify-self:start;cursor:pointer}
+.wl small{font-size:13px;color:#A9A69F;letter-spacing:.02em}
+.wl-done{display:none;font-family:var(--serif);font-size:30px;line-height:1.3}
+.wl.sent{display:none}.wl.sent+.wl-done{display:block}
+.vh{position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wl{position:relative}
+
 @media (max-width: 980px){
   section{padding:100px 0}
   .wrap{padding:0 24px}
@@ -194,7 +224,7 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
   .top nav,.top .right .hide-m{display:none}
   .top .logo{justify-self:start}
   .top .logo img{height:24px}
-  .top .begin{padding:10px 16px;font-size:11px}
+  .top .begin{padding:10px 14px;font-size:10px;letter-spacing:.18em}
   .timeline,.promise,.steps,.offer,.ways,.layouts{grid-template-columns:1fr 1fr}
   .specs{grid-template-columns:1fr 1fr}
   .split,.callimg,.final,.plans{grid-template-columns:1fr}
@@ -205,6 +235,9 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
   .swipe{margin:18px 24px 0}
   .plan{padding:44px 30px}
   .phones{justify-content:flex-start}
+  .marquee li{font-size:24px}
+  .marquee .label{left:24px}
+  .wl .row{grid-template-columns:1fr}
 }
 @media (max-width: 600px){
   .timeline,.promise,.steps,.offer,.ways,.layouts,.specs{grid-template-columns:1fr}
@@ -222,7 +255,7 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
   <div class="bar">
     <nav><a href="#heirloom">The book</a><a href="#how">How it works</a><a href="#legacy">Our promise</a></nav>
     <a class="logo" href="#top" aria-label="Heartloom home"><img src="images/wordmark-bone.svg" alt="Heartloom"></a>
-    <div class="right"><a class="hide-m" href="#pricing" style="text-decoration:none">Pricing</a><a class="begin" href="#pricing">Begin</a></div>
+    <div class="right"><a class="hide-m" href="#pricing" style="text-decoration:none">Pricing</a><a class="begin" href="#waitlist">Join the waitlist</a></div>
   </div>
 </header>
 
@@ -231,10 +264,14 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
   <div class="inner">
     <div class="eyebrow" style="color:#E7E3DC">A life, kept for generations</div>
     <h1>Let them be known by generations they’ll never meet.</h1>
-    <a class="btn light" href="#pricing">Begin their legacy</a>
-    <div class="note">From A$199 · Free delivery Australia-wide</div>
+    <a class="btn light" href="#waitlist">Join the waitlist</a>
+    <div class="note">Launching soon · Be first to know, and first in line</div>
   </div>
 </section>
+
+<div class="marquee" aria-label="Occasions to give Heartloom">
+  <div class="track"><ul><li>For Christmas</li><li>For Mother’s Day</li><li>For Father’s Day</li><li>For a 90th birthday</li><li>For a golden anniversary</li><li>For a new grandparent</li><li>For their retirement</li><li>For Lunar New Year</li><li>For Diwali</li><li>For Eid</li><li>For a wedding</li><li>For a new baby</li><li>For the day they arrived in Australia</li><li>For ANZAC Day</li><li>For a 70th birthday</li><li>For the family reunion</li><li>For yourself</li><li>Just because</li></ul><ul aria-hidden="true"><li>For Christmas</li><li>For Mother’s Day</li><li>For Father’s Day</li><li>For a 90th birthday</li><li>For a golden anniversary</li><li>For a new grandparent</li><li>For their retirement</li><li>For Lunar New Year</li><li>For Diwali</li><li>For Eid</li><li>For a wedding</li><li>For a new baby</li><li>For the day they arrived in Australia</li><li>For ANZAC Day</li><li>For a 70th birthday</li><li>For the family reunion</li><li>For yourself</li><li>Just because</li></ul></div>
+</div>
 
 <section class="statement">
   <div class="wrap">
@@ -372,7 +409,7 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
     </div>
     <div class="team">
       <p>A writer, a sound editor, a photo restorer, an illustrator, a book designer and a bookbinder. Together, in one gift.</p>
-      <a class="btn" href="#pricing">Begin their legacy</a>
+      <a class="btn" href="#waitlist">Join the waitlist</a>
     </div>
   </div>
 </section>
@@ -403,9 +440,9 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
 <section class="on-dark" id="pricing">
   <div class="wrap">
     <div style="text-align:center">
-      <div class="eyebrow">Begin their legacy</div>
+      <div class="eyebrow">Pricing at launch</div>
       <h2 style="margin:22px 0 20px">One gift. Remembered for generations.</h2>
-      <p class="lead" style="margin:0 auto">One payment, in Australian dollars. No subscription, no deadline.</p>
+      <p class="lead" style="margin:0 auto">One payment, in Australian dollars. No subscription, no deadline. We’re launching soon: join the waitlist to be first in line.</p>
     </div>
     <div class="plans">
       <div class="plan">
@@ -413,14 +450,14 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
         <h3 style="margin-top:14px">Heartloom</h3>
         <div class="price">A$199</div>
         <ul><li>The Heartloom app: speak, write, edit, add photographs</li><li>Up to 12 guided phone calls, whenever suits</li><li>Every story kept in their voice, in the Archive</li><li>A letter to future generations</li><li>One linen hardcover, in a crested gift box</li></ul>
-        <a class="btn light" href="mailto:hello@heartloom.com.au?subject=Begin%20a%20Heartloom">Begin their legacy</a>
+        <a class="btn light" href="#waitlist">Join the waitlist</a>
       </div>
       <div class="plan">
         <div class="eyebrow">For up to three storytellers</div>
         <h3 style="margin-top:14px">Heartloom Family</h3>
         <div class="price">A$349</div>
         <ul><li>Everything in Heartloom, plus up to 24 calls</li><li>Up to three storytellers in one book</li><li>First-language edition with translation</li><li>Photo restoration included</li><li>Two linen hardcovers, each in a crested gift box</li></ul>
-        <a class="btn light" href="mailto:hello@heartloom.com.au?subject=Begin%20a%20Heartloom%20Family">Begin a family legacy</a>
+        <a class="btn light" href="#waitlist">Join the waitlist</a>
       </div>
     </div>
     <p class="plans-note">The Legacy Promise with every Heartloom · Additional copies A$59 · Free delivery Australia-wide · [GUARANTEE]-day love-it guarantee</p>
@@ -448,9 +485,29 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
     <img loading="lazy" src="images/father-book.jpg" alt="A daughter and her father smiling as they turn the pages of a family memoir">
     <div class="txt">
       <img src="images/crest-bone.svg" alt="">
-      <h2 style="margin-bottom:26px">The best time to ask is now.</h2>
-      <p class="lead" style="margin-bottom:44px">One day these stories will be all your family has left to hold. Give them the chance to be told, kept and passed down.</p>
-      <div><a class="btn light" href="#pricing">Begin their legacy</a></div>
+      <div class="eyebrow" id="waitlist" style="scroll-margin-top:40px">The waitlist</div>
+      <h2 style="margin:22px 0 22px">The best time to ask is now.</h2>
+      <p class="lead" style="margin-bottom:34px">Heartloom opens to its first families soon. Join the waitlist and you’ll be first to know, and first in line.</p>
+      <form class="wl" action="https://formsubmit.co/reginal.ram@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New Heartloom waitlist sign-up">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://heartloom.com.au/#waitlist">
+        <input type="text" name="_honey" class="vh" tabindex="-1" autocomplete="off">
+        <div class="row">
+          <label><span class="vh">First name</span><input type="text" name="name" placeholder="First name" autocomplete="given-name" required></label>
+          <label><span class="vh">Email</span><input type="email" name="email" placeholder="Email address" autocomplete="email" required></label>
+        </div>
+        <label><span class="vh">Who is the story for?</span>
+          <select name="story_for" required>
+            <option value="" disabled selected>Whose story would you like to keep?</option>
+            <option>A parent</option><option>A grandparent</option><option>A partner</option><option>My own story</option><option>Someone else</option>
+          </select>
+        </label>
+        <button class="btn light" type="submit">Join the waitlist</button>
+        <small>We’ll only email you about Heartloom’s launch. Unsubscribe any time.</small>
+      </form>
+      <div class="wl-done" role="status">Thank you. You’re on the list, and we’ll be in touch before anyone else.</div>
     </div>
   </div>
 </section>
@@ -461,5 +518,17 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
   <small>Made with care in Brisbane, Australia · © 2026 Heartloom</small>
 </footer>
 
+<script>
+document.querySelectorAll('form.wl').forEach(function(f){
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var b=f.querySelector('button'); b.disabled=true; b.textContent='Sending…';
+    var data=Object.fromEntries(new FormData(f).entries());
+    fetch('https://formsubmit.co/ajax/reginal.ram@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){if(!r.ok)throw 0; f.classList.add('sent');})
+      .catch(function(){b.disabled=false; b.textContent='Join the waitlist'; f.submit();});
+  });
+});
+</script>
 </body>
 </html>
