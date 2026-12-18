@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Heartloom — A life, kept for generations</title>
-<meta name="description" content="Heartloom guides you, or someone you love, to tell a life story in their own words and voice, and binds it into a linen hardcover heirloom where every chapter can still be heard. Made in Brisbane, Australia.">
+<title>Heartloom Life Stories — A life, kept for generations</title>
+<meta name="description" content="Heartloom Life Stories guides you, or someone you love, to tell a life story in their own words and voice, and binds it into a linen hardcover heirloom where every chapter can still be heard. Made in Brisbane, Australia.">
 <link rel="canonical" href="https://heartloom.com.au/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://heartloom.com.au/">
-<meta property="og:title" content="Heartloom — A life, kept for generations">
+<meta property="og:title" content="Heartloom Life Stories — A life, kept for generations">
 <meta property="og:description" content="Their story, in their own words and voice, bound into a linen hardcover heirloom for the generations to come.">
 <meta property="og:image" content="https://heartloom.com.au/images/hero-mum-dad.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -53,7 +53,9 @@ section{padding:140px 0}
 .top .right{display:flex;gap:34px;justify-content:flex-end;align-items:center}
 .top .begin{border:1px solid rgba(244,239,230,.7);padding:12px 22px;text-decoration:none}
 .top .begin:hover{background:var(--bone);color:var(--ink)}
+.top .logo{display:flex;flex-direction:column;align-items:center;text-decoration:none}
 .top .logo img{height:32px;width:auto}
+.top .logo span,footer .tag{font-family:var(--sans);font-size:10px;font-weight:500;letter-spacing:.42em;text-transform:uppercase;margin-top:8px;padding-left:.42em;opacity:.8}
 
 /* hero */
 .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;justify-content:flex-start;text-align:left;color:var(--bone);background:var(--ink);overflow:hidden;padding:0}
@@ -278,7 +280,9 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
   .top .bar{grid-template-columns:auto 1fr;padding:20px 22px}
   .top nav,.top .right .hide-m{display:none}
   .top .logo{justify-self:start}
+  .top .logo{align-items:flex-start}
   .top .logo img{height:24px}
+  .top .logo span{font-size:8px;margin-top:6px}
   .top .begin{padding:10px 14px;font-size:10px;letter-spacing:.18em}
   .timeline,.promise,.steps,.offer,.ways,.layouts{grid-template-columns:1fr 1fr}
   .specs{grid-template-columns:1fr 1fr}
@@ -314,7 +318,7 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
 <header class="top">
   <div class="bar">
     <nav><a href="#heirloom">The book</a><a href="#try">How it works</a><a href="#legacy">Our promise</a></nav>
-    <a class="logo" href="#top" aria-label="Heartloom home"><img src="images/wordmark-bone.svg" alt="Heartloom"></a>
+    <a class="logo" href="#top" aria-label="Heartloom Life Stories home"><img src="images/wordmark-bone.svg" alt="Heartloom"><span>Life Stories</span></a>
     <div class="right"><a class="hide-m" href="#pricing" style="text-decoration:none">Pricing</a><a class="begin" href="#waitlist">Join the waitlist</a></div>
   </div>
 </header>
@@ -628,6 +632,7 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
 
 <footer>
   <img class="wm" src="images/wordmark-ink.svg" alt="Heartloom">
+  <div class="tag" style="font-size:11px;color:var(--pewter);margin:-14px 0 30px">Life Stories</div>
   <p style="font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.4;margin:-8px auto 36px;max-width:520px;padding:0 24px">We weave the stories of a life into something your family can hold, hear, and hand down.</p>
   <div class="links"><a href="#heirloom">The book</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a><a href="mailto:hello@heartloom.com.au">hello@heartloom.com.au</a></div>
   <small>Made with care in Brisbane, Australia · © 2026 Heartloom</small>
