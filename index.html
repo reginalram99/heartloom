@@ -96,10 +96,18 @@ section{padding:140px 0}
 .gallery figure{flex:0 0 auto;margin:0;scroll-snap-align:start}
 .gallery figure img{height:560px;width:auto;max-width:86vw;object-fit:cover}
 .gallery figcaption{margin-top:16px;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--pewter)}
-.specs{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--rule);margin-top:90px}
-.specs div{padding:30px 24px 0 0}
-.specs strong{display:block;font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.2;margin-bottom:8px}
-.specs span{font-size:15px;color:var(--muted);line-height:1.6}
+.specs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:72px;margin-top:100px;padding-top:72px;border-top:1px solid var(--rule)}
+.specs .intro h3{font-size:clamp(32px,3.2vw,44px);font-weight:300;line-height:1.1;margin:22px 0 22px}
+.specs .intro p{margin:0 0 34px;font-size:16px;line-height:1.7;color:var(--muted)}
+.specs .linens{display:flex;gap:22px;flex-wrap:wrap}
+.specs .linens span{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.specs .linens i{width:26px;height:26px;border-radius:50%;border:1px solid rgba(20,24,43,.25);background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.07) 0 1px,transparent 1px 3px),repeating-linear-gradient(-45deg,rgba(0,0,0,.06) 0 1px,transparent 1px 3px)}
+.specs .box{margin-top:38px;padding-top:24px;border-top:1px solid var(--rule);font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--pewter);line-height:2}
+.specs .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);align-self:start}
+.specs .grid>div{background:var(--paper);padding:34px 28px 36px}
+.specs .si{display:block;width:40px;height:40px;color:var(--ink);opacity:.8;margin-bottom:22px}
+.specs strong{display:block;font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.2;margin-bottom:10px}
+.specs .grid span{display:block;font-size:15px;color:var(--muted);line-height:1.65}
 .swipe{margin:18px 40px 0;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--pewter)}
 
 /* app */
@@ -287,7 +295,8 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
   .top .logo span{font-size:8px;margin-top:6px}
   .top .begin{padding:10px 14px;font-size:10px;letter-spacing:.18em}
   .timeline,.promise,.steps,.offer,.ways,.layouts{grid-template-columns:1fr 1fr}
-  .specs{grid-template-columns:1fr 1fr}
+  .specs{grid-template-columns:1fr;gap:56px}
+  .specs .grid{grid-template-columns:1fr 1fr}
   .split,.callimg,.final,.plans,.try{grid-template-columns:1fr}
   .try{gap:56px}
   .demo{margin:0 auto}
@@ -304,7 +313,12 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
   .wl .row{grid-template-columns:1fr}
 }
 @media (max-width: 600px){
-  .timeline,.promise,.steps,.offer,.ways,.layouts,.specs{grid-template-columns:1fr}
+  .timeline,.promise,.steps,.offer,.ways,.layouts{grid-template-columns:1fr}
+  .specs{margin-top:72px;padding-top:56px}
+  .specs .grid{grid-template-columns:1fr}
+  .specs .grid>div{display:grid;grid-template-columns:40px 1fr;column-gap:20px;padding:26px 22px}
+  .specs .si{margin:2px 0 0;grid-row:span 2}
+  .specs strong{font-size:23px;margin-bottom:6px}
   .feat li{grid-template-columns:1fr;gap:6px}
   .demo{width:300px;height:600px}
   .picks button{font-size:22px}
@@ -387,11 +401,21 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
   <div class="swipe">Scroll to see more →</div>
   <div class="wrap">
     <div class="specs">
-      <div><strong>A5 hardcover</strong><span>148 × 210 mm, made to hold and to post</span></div>
-      <div><strong>Linen bookcloth</strong><span>Foil-stamped with the crest and their title</span></div>
-      <div><strong>[100–200] pages</strong><span>Thick, cream archival paper</span></div>
-      <div><strong>Their voice</strong><span>A code beside every story plays the recording</span></div>
-      <div><strong>Ribbon marker</strong><span>And an optional photograph on the cover</span></div>
+      <div class="intro">
+        <div class="eyebrow">The details</div>
+        <h3>Made to be held, read aloud and handed down</h3>
+        <p>Every Heartloom is bound to order and read by a real person before it reaches you, so it feels as considered as the life inside it.</p>
+        <div class="linens"><span><i style="background-color:#14182B"></i>Midnight</span><span><i style="background-color:#F1EADD"></i>Bone</span><span><i style="background-color:#D9CFBF"></i>Stone</span></div>
+        <div class="box">In a crested midnight gift box<br>Free delivery in Australia</div>
+      </div>
+      <div class="grid">
+        <div><svg class="si" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="11" y="6" width="18" height="26" rx=".6"/><path d="M13.5 6v26"/><path d="M7 6v26M6 6h2M6 32h2M11 36h18M11 35v2M29 35v2" stroke-width=".7"/></svg><strong>A5 hardcover</strong><span>148 × 210 mm. Sized to rest in two hands, and to post to family anywhere.</span></div>
+        <div><svg class="si" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="24" height="24" rx=".6"/><path d="M8 14h24M8 20h24M8 26h24M14 8v24M20 8v24M26 8v24" stroke-width=".55"/></svg><strong>Linen bookcloth</strong><span>A soft, woven cover in Midnight, Bone or Stone that only grows lovelier with use.</span></div>
+        <div><svg class="si" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="21" r="14"/><circle cx="20" cy="21" r="11.8" stroke-width=".6"/><path fill="currentColor" stroke="none" d="M20 2Q20 4 22 4Q20 4 20 6Q20 4 18 4Q20 4 20 2Z"/><path d="M16 15v12M24 15v12M14.6 15h3M14.6 27h3M22.6 15h3M22.6 27h3M16 21.2c2.5-1.6 5.5 1.6 8 0"/></svg><strong>Foil-stamped crest</strong><span>Their title and the Heartloom crest, pressed in silver or midnight foil.</span></div>
+        <div><svg class="si" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12c4-2 8-2 12 0 4-2 8-2 12 0v18c-4-2-8-2-12 0-4-2-8-2-12 0z"/><path d="M20 12v18"/><path d="M11 17c2.5-.8 4.5-.8 6 0M11 21c2.5-.8 4.5-.8 6 0M23 17c1.5-.8 3.5-.8 6 0M23 21c1.5-.8 3.5-.8 6 0" stroke-width=".7"/></svg><strong>Up to 200 pages</strong><span>Thick, cream archival paper, made to be turned for generations.</span></div>
+        <div><svg class="si" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 17v6M14.5 13v14M18 10v20M21.5 14v12M25 17v6M28.5 19v2"/></svg><strong>Their voice, inside</strong><span>A code beside every story plays the original recording, in their own voice.</span></div>
+        <div><svg class="si" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="5" width="20" height="27" rx=".6"/><path d="M12.5 5v27"/><path d="M22 5v31l2.2-2.4 2.2 2.4V5" /></svg><strong>Ribbon &amp; photo</strong><span>A ribbon marker to keep their place, and a treasured photograph on the cover if you wish.</span></div>
+      </div>
     </div>
   </div>
 </section>
