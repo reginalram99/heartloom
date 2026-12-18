@@ -81,8 +81,10 @@ section{padding:140px 0}
 .timeline div{padding:34px 28px 0 0}
 .timeline .yr{font-family:var(--serif);font-size:54px;font-weight:300;line-height:1}
 .timeline p{margin:14px 0 0;color:#C9C6BE;font-size:16px;line-height:1.6}
+.timeline img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin:0 0 4px;-webkit-mask-image:radial-gradient(ellipse 78% 76% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 78% 76% at 50% 50%,#000 60%,transparent 100%)}
+.promise .pi{display:block;width:44px;height:44px;margin:0 0 26px;color:#D8D2C6;opacity:.9}
 .promise{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(244,239,230,.18);border:1px solid rgba(244,239,230,.18);margin-top:110px}
-.promise div{background:var(--ink);padding:40px 32px}
+.promise>div{background:var(--ink);padding:40px 32px}
 .promise h3{font-size:26px;margin:14px 0 12px}
 .promise p{margin:0;color:#C9C6BE;font-size:16px;line-height:1.65}
 
@@ -354,16 +356,16 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
     <div class="eyebrow">A legacy, not just a book</div>
     <h2 style="margin-top:22px;max-width:900px">Let them be known by generations they’ll never meet.</h2>
     <div class="timeline">
-      <div><div class="yr">2026</div><p>Nonna, 84, tells the story of the ship that brought her to Melbourne.</p></div>
-      <div><div class="yr">2041</div><p>Her granddaughter reads Chapter VII aloud at her wedding.</p></div>
-      <div><div class="yr">2063</div><p>A great-grandson scans the page and hears her laugh for the first time.</p></div>
-      <div><div class="yr">2090</div><p>Her great-great-grandchildren learn where they come from.</p></div>
+      <div><img src="images/legacy-2026-nonna.jpg" alt="Watercolour of Nonna at her kitchen table telling her story, a ship at the pier through the window" width="1200" height="800" loading="lazy" decoding="async"><div class="yr">2026</div><p>Nonna, 84, tells the story of the ship that brought her to Melbourne.</p></div>
+      <div><img src="images/legacy-2041-wedding.jpg" alt="Watercolour of a bride reading aloud from a linen book at her wedding" width="1200" height="800" loading="lazy" decoding="async"><div class="yr">2041</div><p>Her granddaughter reads Chapter VII aloud at her wedding.</p></div>
+      <div><img src="images/legacy-2063-listening.jpg" alt="Watercolour of a young man scanning a page of the book with his phone and smiling as he listens" width="1200" height="800" loading="lazy" decoding="async"><div class="yr">2063</div><p>A great-grandson scans the page and hears her laugh for the first time.</p></div>
+      <div><img src="images/legacy-2090-children.jpg" alt="Watercolour of children gathered around the book with their mother, the sea behind them" width="1200" height="800" loading="lazy" decoding="async"><div class="yr">2090</div><p>Her great-great-grandchildren learn where they come from.</p></div>
     </div>
     <div class="promise">
-      <div><div class="eyebrow">The Archive</div><h3>Their voice, kept for generations</h3><p>Every recording, photo and word, held safely for your family. The codes in the book keep playing them, decade after decade.</p></div>
-      <div><div class="eyebrow">The Legacy Promise</div><h3>Yours, never ours</h3><p>Download everything whenever you like. And if Heartloom ever closed, we’d send your family the complete archive first.</p></div>
-      <div><div class="eyebrow">A living thread</div><h3>Every generation adds a chapter</h3><p>Children and grandchildren can add their own, and every new branch of the family can have its own copy.</p></div>
-      <div><div class="eyebrow">The final chapter</div><h3>A letter to the ones they’ll never meet</h3><p>Every Heartloom closes with a letter, in their own voice, to the generations still to come.</p></div>
+      <div><svg class="pi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="25" r="18"/><circle cx="24" cy="25" r="15.5" stroke-width=".6"/><path fill="currentColor" stroke="none" d="M24 1.6Q24 4.2 26.6 4.2Q24 4.2 24 6.800000000000001Q24 4.2 21.4 4.2Q24 4.2 24 1.6Z"/><path d="M17.5 22.5v5M20.5 19v12M23.5 16.5v17M26.5 20v10M29.5 22v6M32.5 24.2v1.6M14.5 24.2v1.6"/></svg><div class="eyebrow">The Archive</div><h3>Their voice, kept for generations</h3><p>Every recording, photo and word, held safely for your family. The codes in the book keep playing them, decade after decade.</p></div>
+      <div><svg class="pi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="25" r="18"/><circle cx="24" cy="25" r="15.5" stroke-width=".6"/><path fill="currentColor" stroke="none" d="M24 1.6Q24 4.2 26.6 4.2Q24 4.2 24 6.800000000000001Q24 4.2 21.4 4.2Q24 4.2 24 1.6Z"/><circle cx="17" cy="25" r="4.2"/><path fill="currentColor" stroke="none" d="M17 23.2Q17 25 18.8 25Q17 25 17 26.8Q17 25 15.2 25Q17 25 17 23.2Z"/><path d="M21.2 25H34M31.5 25v3.4M34 25v2.4M28.8 25v2"/></svg><div class="eyebrow">The Legacy Promise</div><h3>Yours, never ours</h3><p>Download everything whenever you like. And if Heartloom ever closed, we’d send your family the complete archive first.</p></div>
+      <div><svg class="pi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="25" r="18"/><circle cx="24" cy="25" r="15.5" stroke-width=".6"/><path fill="currentColor" stroke="none" d="M24 1.6Q24 4.2 26.6 4.2Q24 4.2 24 6.800000000000001Q24 4.2 21.4 4.2Q24 4.2 24 1.6Z"/><path d="M24 37c-2.5-2.5 2.5-5 0-8s2.5-4.5 0-7.5"/><path d="M24 21.5c0-3.5-4-4-6.5-7.5M24 21.5c0-3.5 4-4 6.5-7.5M24 21.5V12.5"/><circle cx="17.3" cy="13.6" r="1" fill="currentColor"/><circle cx="30.7" cy="13.6" r="1" fill="currentColor"/><circle cx="24" cy="12" r="1" fill="currentColor"/></svg><div class="eyebrow">A living thread</div><h3>Every generation adds a chapter</h3><p>Children and grandchildren can add their own, and every new branch of the family can have its own copy.</p></div>
+      <div><svg class="pi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="25" r="18"/><circle cx="24" cy="25" r="15.5" stroke-width=".6"/><path fill="currentColor" stroke="none" d="M24 1.6Q24 4.2 26.6 4.2Q24 4.2 24 6.800000000000001Q24 4.2 21.4 4.2Q24 4.2 24 1.6Z"/><rect x="14" y="19" width="20" height="13.5" rx=".4"/><path d="M14 19.4l10 7.6 10-7.6"/><circle cx="24" cy="27" r="3.2" fill="var(--ink)"/><path fill="currentColor" stroke="none" d="M24 25.3Q24 27 25.7 27Q24 27 24 28.7Q24 27 22.3 27Q24 27 24 25.3Z"/></svg><div class="eyebrow">The final chapter</div><h3>A letter to the ones they’ll never meet</h3><p>Every Heartloom closes with a letter, in their own voice, to the generations still to come.</p></div>
     </div>
   </div>
 </section>
