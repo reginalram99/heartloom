@@ -121,7 +121,7 @@ section{padding:140px 0}
 .stores span{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--pewter);line-height:2}
 
 /* ways */
-.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:64px}
+.ways{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:64px}
 .ways div{background:var(--paper);padding:40px 34px}
 .ways p{margin:12px 0 0;color:var(--muted);font-size:16px}
 .callimg{display:grid;grid-template-columns:1.1fr 1fr;gap:80px;align-items:center}
@@ -216,6 +216,58 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
 .wl.sent{display:none}.wl.sent+.wl-done{display:block}
 .vh{position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .wl{position:relative}
+/* try it */
+.try{display:grid;grid-template-columns:1fr 340px;gap:80px;align-items:center;margin-top:64px}
+.picks{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.picks button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--rule);font-family:var(--serif);font-size:26px;line-height:1.25;color:var(--muted);transition:color .3s}
+.picks button i{font-style:normal;font-size:16px;color:var(--pewter)}
+.picks button:hover,.picks button[aria-pressed="true"]{color:var(--ink)}
+.picks button[aria-pressed="true"] i{color:var(--ink)}
+.picks button:focus-visible{outline:1px solid var(--ink);outline-offset:6px}
+.trycap{margin-top:34px;min-height:96px}
+.trycap .eyebrow{display:block;margin-bottom:10px}
+.trycap h3{font-size:30px;margin:0 0 8px}
+.trycap p{margin:0;font-size:16px;color:var(--muted)}
+.demo{width:340px;height:640px;background:var(--ink);border-radius:52px;padding:12px;box-shadow:0 50px 70px -40px rgba(20,24,43,.6);position:relative}
+.dscreen{width:100%;height:100%;border-radius:42px;overflow:hidden;background:var(--paper);position:relative}
+.bars{position:absolute;top:22px;left:26px;right:26px;display:flex;gap:5px;z-index:2}
+.bars i{flex:1;height:2px;background:var(--rule)}
+.bars i.on{background:var(--ink)}
+.dstep{position:absolute;inset:0;padding:58px 24px 90px;display:flex;flex-direction:column;gap:14px;opacity:0;visibility:hidden;transition:opacity .5s}
+.dstep.on{opacity:1;visibility:visible}
+.dstep .k{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--pewter)}
+.dstep .t{font-family:var(--serif);font-size:25px;line-height:1.2}
+.dstep img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.clock{font-family:var(--serif);font-weight:300;font-size:72px;line-height:1;text-align:center;margin-top:30px}
+.bubble{background:var(--stone);padding:16px 18px;font-size:14px;line-height:1.55;color:var(--ink);margin-top:auto}
+.bubble small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--pewter);margin-bottom:8px}
+.bubble b{font-family:var(--serif);font-weight:400;font-size:19px;display:block;margin:4px 0}
+.drec{margin:auto auto 0;display:flex;flex-direction:column;align-items:center;gap:12px}
+.drec .r{width:72px;height:72px;border-radius:50%;border:1px solid var(--ink);display:flex;align-items:center;justify-content:center}
+.drec .r i{width:22px;height:22px;background:var(--ink)}
+.dstep .wave i{animation:wv 1.2s ease-in-out infinite alternate}
+.dstep .wave i:nth-child(2n){animation-delay:.3s}.dstep .wave i:nth-child(3n){animation-delay:.6s}
+@keyframes wv{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.tx{font-family:var(--serif);font-size:21px;line-height:1.5;margin-top:6px}
+.tx s{color:var(--pewter);text-decoration-thickness:1px}
+.tx2{font-family:var(--serif);font-size:21px;line-height:1.5;border-top:1px solid var(--rule);padding-top:14px}
+.dpage{background:#fff;box-shadow:0 20px 30px -24px rgba(20,24,43,.5);padding:22px 20px;display:flex;flex-direction:column;gap:10px;text-align:center}
+.dpage .code{width:40px;height:40px;margin:0 auto;color:var(--ink)}
+.dpage .code.big{width:72px;height:72px}
+.scanf{position:relative;padding:14px;margin:0 auto}
+.scanf::before{content:"";position:absolute;inset:0;border:1px solid var(--ink);clip-path:polygon(0 0,30% 0,30% 2px,2px 2px,2px 30%,0 30%,0 70%,2px 70%,2px calc(100% - 2px),30% calc(100% - 2px),30% 100%,70% 100%,70% calc(100% - 2px),calc(100% - 2px) calc(100% - 2px),calc(100% - 2px) 70%,100% 70%,100% 30%,calc(100% - 2px) 30%,calc(100% - 2px) 2px,70% 2px,70% 0,100% 0,100% 100%,0 100%)}
+.dpage .t{font-size:20px}
+.dpage p{margin:0;text-align:left;font-family:var(--serif);font-size:15px;line-height:1.5;color:var(--muted)}
+.dpage .pn{font-size:10px;color:var(--pewter)}
+.dplay{margin-top:auto;border:1px solid var(--rule);padding:14px 16px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;font-size:12px;color:var(--pewter)}
+.dplay .pl{width:0;height:0;border-left:11px solid var(--ink);border-top:7px solid transparent;border-bottom:7px solid transparent}
+.dplay .bar{height:2px;background:var(--rule);position:relative}
+.dplay .bar i{position:absolute;left:0;top:0;bottom:0;width:22%;background:var(--ink)}
+.dnav{position:absolute;bottom:30px;left:0;right:0;display:flex;justify-content:center;gap:10px;z-index:2}
+.dnav button{all:unset;cursor:pointer;width:46px;height:46px;border:1px solid var(--rule);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--ink);background:var(--paper)}
+.dnav button:disabled{opacity:.35;cursor:default}
+.dnav button:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+
 
 @media (max-width: 980px){
   section{padding:100px 0}
@@ -227,7 +279,10 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
   .top .begin{padding:10px 14px;font-size:10px;letter-spacing:.18em}
   .timeline,.promise,.steps,.offer,.ways,.layouts{grid-template-columns:1fr 1fr}
   .specs{grid-template-columns:1fr 1fr}
-  .split,.callimg,.final,.plans{grid-template-columns:1fr}
+  .split,.callimg,.final,.plans,.try{grid-template-columns:1fr}
+  .try{gap:56px}
+  .demo{margin:0 auto}
+  .ways{grid-template-columns:1fr 1fr}
   .final .txt{padding:80px 24px}
   .final > img{height:420px}
   .gallery{padding:0 24px 10px}
@@ -242,6 +297,8 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
 @media (max-width: 600px){
   .timeline,.promise,.steps,.offer,.ways,.layouts,.specs{grid-template-columns:1fr}
   .feat li{grid-template-columns:1fr;gap:6px}
+  .demo{width:300px;height:600px}
+  .picks button{font-size:22px}
   .gallery figure img{height:auto;width:82vw;max-height:520px}
   .hero .inner{padding:120px 24px 9vh}
   .hero img.bg{object-position:72% 50%}
@@ -253,7 +310,7 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
 
 <header class="top">
   <div class="bar">
-    <nav><a href="#heirloom">The book</a><a href="#how">How it works</a><a href="#legacy">Our promise</a></nav>
+    <nav><a href="#heirloom">The book</a><a href="#try">How it works</a><a href="#legacy">Our promise</a></nav>
     <a class="logo" href="#top" aria-label="Heartloom home"><img src="images/wordmark-bone.svg" alt="Heartloom"></a>
     <div class="right"><a class="hide-m" href="#pricing" style="text-decoration:none">Pricing</a><a class="begin" href="#waitlist">Join the waitlist</a></div>
   </div>
@@ -346,8 +403,8 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
       <ul class="feat">
         <li><b>Speak</b><span>Tap record and simply talk, in English or your first language.</span></li>
         <li><b>Shape</b><span>Edit a word, move a chapter, add the part you forgot. You approve every page.</span></li>
-        <li><b>Picture</b><span>Photograph old prints straight from the album; we restore them for the book.</span></li>
-        <li><b>Share</b><span>Family can listen to each new story, send a question, or add a memory of their own.</span></li>
+        <li><b>Picture</b><span>Photograph old prints straight from the album, or begin with one and we’ll ask what was happening. We restore them for the book.</span></li>
+        <li><b>Share</b><span>Invite as much of the family as you like to listen to each new story, send a question, or add a memory of their own.</span></li>
       </ul>
       <div class="stores"><img src="images/app-icon.svg" alt="Heartloom app icon"><span>App Store · coming soon<br>Google Play · coming soon</span></div>
     </div>
@@ -367,13 +424,14 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
     <div>
       <div class="eyebrow">Tell it your way</div>
       <h2 style="margin:22px 0 26px;font-size:clamp(36px,4vw,56px)">Rather talk it through? Simply pick up the phone.</h2>
-      <p class="lead">The app is home base, but every story finds its way into the same book, however it’s told.</p>
+      <p class="lead">The app is home base, but every story finds its way into the same book, however it’s told. Nothing to download unless you’d like to.</p>
     </div>
   </div>
   <div class="wrap">
     <div class="ways">
       <div><h3>A guided phone call</h3><p>We ring at a time that suits, ask one good question, and listen. Even on a landline.</p></div>
       <div><h3>Sitting together</h3><p>One person asks the questions from the app, the other tells the stories, and it’s all recorded.</p></div>
+      <div><h3>By text or email</h3><p>Each question arrives as a message. Reply with a voice note whenever it suits. No app, no password.</p></div>
       <div><h3>At the computer</h3><p>Prefer a keyboard? Write longer chapters at heartloom.com.au, and everything stays in sync.</p></div>
     </div>
   </div>
@@ -392,6 +450,54 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
   </div>
 </section>
 
+<section id="try" style="background:var(--paper)">
+  <div class="wrap">
+    <div class="eyebrow">See it for yourself</div>
+    <h2 style="margin:22px 0 26px;max-width:900px">Choose a question. Watch it become a chapter.</h2>
+    <p class="lead">A question arrives, they simply talk, and their words find their place in the book, with their voice a scan away.</p>
+    <div class="try">
+      <div>
+        <ul class="picks" aria-label="Choose a question">
+          <li><button type="button" data-q="0" aria-pressed="true"><i>I</i>What was the house you grew up in like?</button></li>
+          <li><button type="button" data-q="1" aria-pressed="false"><i>II</i>How did you two meet?</button></li>
+          <li><button type="button" data-q="2" aria-pressed="false"><i>III</i>What was your very first job?</button></li>
+          <li><button type="button" data-q="3" aria-pressed="false"><i>IV</i>What was happening in this photograph?</button></li>
+        </ul>
+        <div class="trycap" aria-live="polite"><span class="eyebrow" id="trynum">Step 1 of 5</span><h3 id="tryh">The question arrives</h3><p id="tryp">By text, by email, in the app, or on a phone call. No download or password needed.</p></div>
+      </div>
+      <div class="demo" aria-label="How a story becomes a chapter">
+        <div class="dscreen">
+          <div class="bars"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+          <div class="dstep on">
+            <div class="clock">9:41</div><div class="k" style="text-align:center">Sunday, 10 May</div>
+            <div class="bubble"><small>This week’s question</small>Hello <span data-f="name"></span>, Sofia would love to hear:<b data-f="q"></b>Reply with a voice message whenever you like, or tap the link to record.</div>
+          </div>
+          <div class="dstep">
+            <img data-f="img" alt="">
+            <div class="t" data-f="q"></div>
+            <div class="drec"><div class="wave"><i style="height:10px"></i><i style="height:20px"></i><i style="height:14px"></i><i style="height:26px"></i><i style="height:12px"></i><i style="height:22px"></i><i style="height:8px"></i><i style="height:18px"></i><i style="height:11px"></i></div><div class="r"><i></i></div><div class="k">Recording · 2:18</div></div>
+          </div>
+          <div class="dstep">
+            <div class="k">As it was said</div>
+            <div class="tx" data-f="raw"></div>
+            <div class="k" style="margin-top:10px">As it will be read</div>
+            <div class="tx2" data-f="clean"></div>
+          </div>
+          <div class="dstep">
+            <div class="dpage"><svg class="code" viewBox="-1 -1 23 23" aria-hidden="true" fill="currentColor"><path d="M0 0h7v7h-7z M1 1v5h5v-5z" fill-rule="evenodd"/><rect x="2" y="2" width="3" height="3"/><path d="M14 0h7v7h-7z M15 1v5h5v-5z" fill-rule="evenodd"/><rect x="16" y="2" width="3" height="3"/><path d="M0 14h7v7h-7z M1 15v5h5v-5z" fill-rule="evenodd"/><rect x="2" y="16" width="3" height="3"/><path d="M8 0h1v1h-1zM9 0h1v1h-1zM11 0h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM12 2h1v1h-1zM8 3h1v1h-1zM12 3h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM11 5h1v1h-1zM9 6h1v1h-1zM11 6h1v1h-1zM12 6h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM1 8h1v1h-1zM4 8h1v1h-1zM9 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM0 9h1v1h-1zM9 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM12 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM0 12h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM18 13h1v1h-1zM20 13h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM18 14h1v1h-1zM19 14h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM9 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM15 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM11 17h1v1h-1zM17 17h1v1h-1zM19 17h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM18 18h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM12 19h1v1h-1zM17 19h1v1h-1zM20 19h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM20 20h1v1h-1z"/></svg><div class="t" data-f="title"></div><img data-f="img" alt=""><p data-f="clean"></p><div class="pn" data-f="page"></div></div>
+          </div>
+          <div class="dstep">
+            <div class="dpage"><div class="scanf"><svg class="code big" viewBox="-1 -1 23 23" aria-hidden="true" fill="currentColor"><path d="M0 0h7v7h-7z M1 1v5h5v-5z" fill-rule="evenodd"/><rect x="2" y="2" width="3" height="3"/><path d="M14 0h7v7h-7z M15 1v5h5v-5z" fill-rule="evenodd"/><rect x="16" y="2" width="3" height="3"/><path d="M0 14h7v7h-7z M1 15v5h5v-5z" fill-rule="evenodd"/><rect x="2" y="16" width="3" height="3"/><path d="M8 0h1v1h-1zM9 0h1v1h-1zM11 0h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM12 2h1v1h-1zM8 3h1v1h-1zM12 3h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM11 5h1v1h-1zM9 6h1v1h-1zM11 6h1v1h-1zM12 6h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM1 8h1v1h-1zM4 8h1v1h-1zM9 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM0 9h1v1h-1zM9 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM12 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM0 12h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM18 13h1v1h-1zM20 13h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM18 14h1v1h-1zM19 14h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM9 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM15 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM11 17h1v1h-1zM17 17h1v1h-1zM19 17h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM18 18h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM12 19h1v1h-1zM17 19h1v1h-1zM20 19h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM20 20h1v1h-1z"/></svg></div><div class="t" data-f="title"></div><img data-f="img" alt="" style="aspect-ratio:16/9"></div>
+            <div class="dplay"><span class="pl"></span><span class="bar"><i></i></span><span>0:31 / 2:18</span></div>
+            <div class="k" style="text-align:center">Playing in <span data-f="name"></span>’s own voice</div>
+          </div>
+          <div class="dnav"><button type="button" class="prev" aria-label="Previous step" disabled>←</button><button type="button" class="next" aria-label="Next step">→</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="offer">
   <div class="wrap">
     <div class="eyebrow">What we do for you</div>
@@ -404,7 +510,7 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
       <div><p class="q">“There’s no photo of that place.”</p><h3>Painted from memory</h3><p>An artist-style watercolour, painted from their description, the place and the era.</p></div>
       <div><p class="q">“I’d rather just talk.”</p><h3>We fit around you</h3><p>A phone call, the app, the computer or an afternoon together, with a real person to help whenever you need one.</p></div>
       <div><p class="q">“What if we get something wrong?”</p><h3>Nothing prints until you love it</h3><p>Read every page and change as much as you like. A real person proofreads every book before it’s bound.</p></div>
-      <div><p class="q">“It has to feel special to give.”</p><h3>A gift from the first moment</h3><p>A beautiful card to present on the day, and a crested gift box when the book arrives.</p></div>
+      <div><p class="q">“It has to feel special to give.”</p><h3>A gift from the first moment</h3><p>Schedule it to arrive by email on the morning of the day, or print a beautiful card to hand over. A crested gift box follows when the book arrives.</p></div>
       <div><p class="q">“What if it isn’t what we hoped?”</p><h3>Our love-it guarantee</h3><p>If it isn’t something your family will treasure, we’ll put it right or refund you. [GUARANTEE terms]</p></div>
     </div>
     <div class="team">
@@ -449,7 +555,7 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
         <div class="eyebrow">For one storyteller</div>
         <h3 style="margin-top:14px">Heartloom</h3>
         <div class="price">A$199</div>
-        <ul><li>The Heartloom app: speak, write, edit, add photographs</li><li>Up to 12 guided phone calls, whenever suits</li><li>Every story kept in their voice, in the Archive</li><li>A letter to future generations</li><li>One linen hardcover, in a crested gift box</li></ul>
+        <ul><li>The Heartloom app: speak, write, edit, add photographs</li><li>Up to 12 guided phone calls, whenever suits</li><li>Every story kept in their voice, in the Archive</li><li>The whole family invited to listen and ask questions</li><li>A letter to future generations</li><li>One linen hardcover, in a crested gift box</li></ul>
         <a class="btn light" href="#waitlist">Join the waitlist</a>
       </div>
       <div class="plan">
@@ -475,6 +581,7 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
       <details><summary>Will the book sound like them?</summary><p>Yes. We tidy the ums but never rewrite their stories, and nothing is bound until every page has been approved.</p></details>
       <details><summary>What happens to the recordings in fifty years?</summary><p>They’re kept in your family’s Heartloom Archive, and the codes in the book keep playing them. You can download everything at any time, and our Legacy Promise means that if Heartloom ever closed, your family would receive the complete archive first.</p></details>
       <details><summary>Who can hear the stories?</summary><p>Only the people your family invites. Recordings are private, and you can download everything whenever you like.</p></details>
+      <details><summary>Can I give Heartloom as a gift?</summary><p>Yes. Choose the day and we’ll email it to them that morning, or print a card to hand over in person. They begin whenever they’re ready, and the book arrives in a crested gift box.</p></details>
       <details><summary>Can I tell my own story?</summary><p>Of course. Many people begin a Heartloom for themselves: for their children, or for grandchildren not yet born.</p></details>
     </div>
   </div>
@@ -529,6 +636,57 @@ document.querySelectorAll('form.wl').forEach(function(f){
       .catch(function(){b.disabled=false; b.textContent='Join the waitlist'; f.submit();});
   });
 });
+
+(function(){
+  var Q=[
+    {name:'Nonna',q:'What was the house you grew up in like?',img:'images/house.jpg',title:'The green front door',page:'12',
+     raw:'It was, <s>um,</s> a little fibro house in Brunswick. Papà painted the front door green, <s>you know,</s> because it reminded him of Calabria.',
+     clean:'It was a little fibro house in Brunswick. Papà painted the front door green, because it reminded him of Calabria.'},
+    {name:'Nonna',q:'How did you two meet?',img:'images/tropea.jpg',title:'The borrowed umbrella',page:'27',
+     raw:'On the beach at Tropea, <s>um,</s> the summer of ’61. He borrowed my umbrella and, <s>and,</s> took three weeks to give it back.',
+     clean:'On the beach at Tropea, the summer of ’61. He borrowed my umbrella and took three weeks to give it back.'},
+    {name:'Nonna',q:'What was your very first job?',img:'images/sugo.jpg',title:'Paid in pasta',page:'41',
+     raw:'Washing dishes at my uncle’s trattoria in Carlton. I was, <s>oh,</s> twelve, <s>I think,</s> and paid in pasta.',
+     clean:'Washing dishes at my uncle’s trattoria in Carlton. I was twelve, and paid in pasta.'},
+    {name:'Nonna',q:'What was happening in this photograph?',img:'images/nonna-kitchen.jpg',title:'Who is everyone?',page:'88',
+     raw:'That’s Sofia and me, <s>um,</s> going through the old albums. She wanted to know who everyone was, <s>so, well,</s> we were there all afternoon.',
+     clean:'That’s Sofia and me, going through the old albums. She wanted to know who everyone was, and we were there all afternoon.'}
+  ];
+  var S=[
+    ['The question arrives','By text, by email, in the app, or on a phone call. No download or password needed.'],
+    ['They simply talk','One tap to record, as long or as short as they like. A photograph is often the best place to start.'],
+    ['We tidy the ums. Never the words.','Pauses and false starts are smoothed away. Every word is still truly theirs.'],
+    ['It becomes a page in the book','Arranged into chapters, set beside the photograph, and read by a real person before it’s bound.'],
+    ['Scan to hear their voice','The code beside every chapter plays the original recording, for as long as there are grandchildren to listen.']
+  ];
+  var root=document.getElementById('try'); if(!root) return;
+  var steps=root.querySelectorAll('.dstep'), bars=root.querySelectorAll('.bars i'), prev=root.querySelector('.prev'), next=root.querySelector('.next');
+  var cur=0;
+  function fill(i){
+    var d=Q[i];
+    root.querySelectorAll('[data-f]').forEach(function(el){
+      var f=el.getAttribute('data-f');
+      if(f==='img'){el.src=d.img;}
+      else if(f==='raw'){el.innerHTML=d.raw;}
+      else if(f==='page'){el.textContent=d.page;}
+      else{el.textContent=d[f];}
+    });
+    root.querySelectorAll('.picks button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-q')==i?'true':'false');});
+  }
+  function go(n){
+    cur=Math.max(0,Math.min(S.length-1,n));
+    steps.forEach(function(s,i){s.classList.toggle('on',i===cur);});
+    bars.forEach(function(b,i){b.classList.toggle('on',i<=cur);});
+    prev.disabled=cur===0; next.disabled=cur===S.length-1;
+    document.getElementById('trynum').textContent='Step '+(cur+1)+' of '+S.length;
+    document.getElementById('tryh').textContent=S[cur][0];
+    document.getElementById('tryp').textContent=S[cur][1];
+  }
+  root.querySelectorAll('.picks button').forEach(function(b){b.addEventListener('click',function(){fill(+b.getAttribute('data-q'));go(0);});});
+  prev.addEventListener('click',function(){go(cur-1);});
+  next.addEventListener('click',function(){go(cur+1);});
+  fill(0); go(0);
+})();
 </script>
 </body>
 </html>
