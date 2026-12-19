@@ -10,10 +10,10 @@
 <meta property="og:url" content="https://heartloom.com.au/">
 <meta property="og:title" content="Heartloom Life Stories — A life, kept for generations">
 <meta property="og:description" content="Their story, in their own words and voice, bound into a linen hardcover heirloom for the generations to come.">
-<meta property="og:image" content="https://heartloom.com.au/images/gift-christmas.jpg">
-<meta property="og:image:width" content="2000">
-<meta property="og:image:height" content="1125">
-<meta property="og:image:alt" content="A son giving his dad a Heartloom gift box at a sunny backyard Christmas lunch">
+<meta property="og:image" content="https://heartloom.com.au/images/hero-cinematic.jpg">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1350">
+<meta property="og:image:alt" content="A daughter laughing with her father on a Queensland verandah at golden hour as he tells a story">
 <meta property="og:site_name" content="Heartloom Life Stories">
 <meta property="og:locale" content="en_AU">
 <meta name="twitter:card" content="summary_large_image">
@@ -403,6 +403,62 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
 .plan.dark .found{color:#C9C6BE}
 @media (max-width:1080px){.offer-in{grid-template-columns:1fr;gap:48px}.seal{max-width:260px;width:100%}.seal .num{font-size:120px}}
 @media (max-width:760px){.offer{padding:80px 0}.seal{max-width:220px;margin:0 auto}.seal .num{font-size:100px}}
+/* cinematic hero */
+.nav{position:fixed;left:0;right:0;background:transparent;color:var(--cream);backdrop-filter:none;-webkit-backdrop-filter:none;transition:background .4s,color .4s,border-color .4s}
+.nav .logo .wm-ink{display:none}
+.nav .logo span{color:rgba(244,239,230,.75)}
+.nav .btn{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1px rgba(244,239,230,.7)}
+.nav .btn:hover{background:var(--cream);color:var(--ink)}
+.nav.scrolled{background:rgba(244,239,230,.94);color:var(--ink);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav.scrolled .logo .wm-bone{display:none}.nav.scrolled .logo .wm-ink{display:block}
+.nav.scrolled .logo span{color:var(--soft)}
+.nav.scrolled .btn{background:var(--ink);color:var(--cream);box-shadow:none}
+.hero{position:relative;min-height:100vh;min-height:100svh;padding:0;display:flex;align-items:flex-end;background:var(--ink);color:var(--cream);overflow:hidden}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%;animation:kb 24s ease-out both}
+@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,24,43,.92) 0%,rgba(20,24,43,.7) 38%,rgba(20,24,43,0) 62%),linear-gradient(0deg,rgba(20,24,43,.7) 0%,rgba(20,24,43,0) 40%)}
+.hero .inner{position:relative;z-index:2;padding-top:160px;padding-bottom:96px;width:100%}
+.hero h1{font-size:clamp(50px,5.6vw,88px);line-height:1;margin:30px 0 28px;max-width:640px}
+.hero h1 em{color:#D9D3C7}
+.hero .lead{font-size:20px;color:#DCD7CE;max-width:560px;margin-bottom:40px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:30px;align-items:center}
+.hero .fine{margin-top:34px;display:flex;flex-wrap:wrap;gap:8px 26px;font-size:13px;letter-spacing:.04em;color:#C9C6BE}
+.hero .fine span{display:inline-flex;align-items:center;gap:8px}
+.hero .fine svg{width:15px;height:15px}
+.hero .pill{background:rgba(244,239,230,.08);border:1px solid rgba(244,239,230,.35);color:var(--cream);text-decoration:none;backdrop-filter:blur(6px)}
+.hero .pill .dot{background:var(--cream)}
+.btn.light{background:var(--cream);color:var(--ink)}
+.btn.light:hover{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1px var(--cream)}
+.link{font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:5px}
+.hero .float.vn{left:auto;right:56px;bottom:96px;z-index:2;color:var(--ink)}
+.float.vn .play{background:var(--ink)}
+.float.vn .play::after{border-left-color:var(--cream)}
+
+/* dream */
+.dream{background:var(--ink);color:var(--cream)}
+.dream .lead{color:#C9C6BE}
+.dream .kicker{color:#C9C6BE}
+.dream h2 em{color:#D9D3C7}
+.scenes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.scenes figure{margin:0;position:relative;aspect-ratio:3/4;overflow:hidden}
+.scenes img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.scenes figure:hover img{transform:scale(1.04)}
+.scenes figure::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,24,43,.97) 0%,rgba(20,24,43,.85) 30%,rgba(20,24,43,.25) 58%,rgba(20,24,43,0) 75%)}
+.scenes figcaption{position:absolute;left:28px;right:28px;bottom:28px;z-index:1}
+.scenes .when{display:block;font-size:11px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:#C9C6BE;margin-bottom:12px}
+.scenes p{font-family:var(--serif);font-size:24px;line-height:1.25;color:var(--cream)}
+@media (max-width:1080px){.hero .float.vn{display:none}.scenes{grid-template-columns:1fr;gap:16px}.scenes figure{aspect-ratio:4/5}}
+@media (max-width:760px){
+  .hero{display:block;min-height:0}
+  .hero .bg{height:470px;object-position:74% 40%;animation:none}
+  .hero .shade{bottom:auto;height:470px;background:linear-gradient(0deg,rgba(20,24,43,1) 0%,rgba(20,24,43,.6) 22%,rgba(20,24,43,0) 50%),linear-gradient(180deg,rgba(20,24,43,.55) 0%,rgba(20,24,43,0) 22%)}
+  .hero .inner{padding-top:420px;padding-bottom:56px}
+  .hero h1{font-size:clamp(44px,12vw,60px);margin:22px 0 20px}
+  .hero .lead{font-size:17px;margin-bottom:30px}
+  .hero .ctas .btn{flex:1 1 100%;justify-content:center}
+  .nav .btn{box-shadow:inset 0 0 0 1px rgba(244,239,230,.7)}
+  .scenes p{font-size:22px}
+}
 </style>
 </head>
 <body id="top">
@@ -410,43 +466,49 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
 <header class="nav" id="nav">
   <div class="wrap in">
     <nav class="links" aria-label="Main"><a href="#how">How it works</a><a href="#book">The book</a><a href="#pricing">Pricing</a><a href="/gift/">Gifting</a></nav>
-    <a class="logo" href="#top" aria-label="Heartloom Life Stories home"><img src="images/wordmark-ink.svg" alt="Heartloom"><span>Life Stories</span></a>
+    <a class="logo" href="#top" aria-label="Heartloom Life Stories home"><img class="wm-bone" src="images/wordmark-bone.svg" alt="Heartloom"><img class="wm-ink" src="images/wordmark-ink.svg" alt=""><span>Life Stories</span></a>
     <div class="right"><a class="btn" href="#waitlist">Join the waitlist</a></div>
   </div>
 </header>
 
 <section class="hero">
-  <div class="wrap grid">
-    <div class="rv">
-      <a class="pill" href="#founding" style="text-decoration:none"><span class="dot"></span>Founding offer · 50% off for the first five families</a>
-      <h1>They’ve got stories you’ve <em>never heard.</em></h1>
-      <p class="lead">Heartloom Life Stories gets Mum, Dad, Nonna or Pop talking, by phone call, voice note or app, and turns it into a beautiful hardcover book. Scan any chapter and hear them tell it.</p>
-      <div class="ctas">
-        <a class="btn" href="#waitlist">Join the waitlist</a>
-        <a class="btn ghost" href="#try">See how it works</a>
-      </div>
-      <div class="fine">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg>Opening January 2027</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg>From A$199, no subscription</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg>Free delivery in Australia</span>
-      </div>
+  <img class="bg" src="images/hero-cinematic.jpg" alt="A daughter laughing with her father on a Queensland verandah at golden hour as he tells a story, a midnight linen Heartloom book on the table beside them" width="2400" height="1350" fetchpriority="high">
+  <div class="shade"></div>
+  <div class="wrap inner">
+    <a class="pill" href="#founding"><span class="dot"></span>Founding offer · 50% off for the first five families</a>
+    <h1>The stories you grew up on. <em>In their voice. Forever.</em></h1>
+    <p class="lead">Heartloom Life Stories captures the people you love in their own words and their own voice, then binds it all into a linen heirloom where every chapter can still be heard.</p>
+    <div class="ctas">
+      <a class="btn light" href="#waitlist">Join the waitlist</a>
+      <a class="link" href="#dream">See how it unfolds</a>
     </div>
-    <div class="hero-vis rv">
-      <div class="blob a"></div><div class="blob b"></div>
-      <div class="ph"><img src="images/hero-verandah.jpg" alt="A woman in her thirties and her mum laughing together on a sunny Queensland verandah while Mum records a story on her phone" width="1200" height="1500" fetchpriority="high"></div>
-      <div class="float vn" aria-hidden="true">
-        <span class="play"></span>
-        <div><div class="who">Mum · voice note</div><div class="wv"><i style="height:8px"></i><i style="height:16px"></i><i style="height:22px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:9px"></i><i style="height:20px"></i><i style="height:14px"></i><i style="height:7px"></i><i style="height:17px"></i><i style="height:11px"></i><i style="height:19px"></i><i style="height:8px"></i></div></div>
-        <div class="q">“Okay, so the first time I met your dad…”</div>
-      </div>
-      <div class="float ch" aria-hidden="true"><i>7</i>New chapter: The road trip, 1984</div>
-    </div>
+    <div class="fine"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg>Opening January 2027</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg>From A$199, no subscription</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg>Free delivery in Australia</span></div>
+  </div>
+  <div class="float vn" aria-hidden="true">
+    <span class="play"></span>
+    <div><div class="who">Dad · chapter seven</div><div class="wv"><i style="height:8px"></i><i style="height:16px"></i><i style="height:22px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:9px"></i><i style="height:20px"></i><i style="height:14px"></i><i style="height:7px"></i><i style="height:17px"></i><i style="height:11px"></i><i style="height:19px"></i><i style="height:8px"></i></div></div>
+    <div class="q">“So there I was, nineteen, a Kombi and forty dollars…”</div>
   </div>
 </section>
 
 <div class="ticker" aria-label="Occasions to give Heartloom">
   <div class="track"><ul><li>For Christmas</li><li>Mother’s Day</li><li>Father’s Day</li><li>Their 60th</li><li>Their 70th</li><li>A new grandparent</li><li>Retirement</li><li>Lunar New Year</li><li>Diwali</li><li>Eid</li><li>Your wedding</li><li>A new baby</li><li>Citizenship day</li><li>The family reunion</li><li>Just because</li></ul><ul aria-hidden="true"><li>For Christmas</li><li>Mother’s Day</li><li>Father’s Day</li><li>Their 60th</li><li>Their 70th</li><li>A new grandparent</li><li>Retirement</li><li>Lunar New Year</li><li>Diwali</li><li>Eid</li><li>Your wedding</li><li>A new baby</li><li>Citizenship day</li><li>The family reunion</li><li>Just because</li></ul></div>
 </div>
+
+
+<section class="dream" id="dream">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="kicker">Picture this</div><h2 style="margin-top:18px">One gift. A year of stories. <em>A lifetime of listening.</em></h2></div>
+      <p class="lead">This is what a Heartloom feels like, from the morning it’s unwrapped to the night the whole family hears it together.</p>
+    </div>
+    <div class="scenes">
+      <figure class="rv"><img loading="lazy" src="images/gift-christmas.jpg" alt="A son giving his dad a Heartloom gift box at a sunny backyard Christmas lunch" width="2000" height="1125" style="object-position:66% 50%"><figcaption><span class="when">Christmas Day</span><p>Dad lifts the lid on a midnight box. Inside, an invitation to tell his story, whenever and however he likes.</p></figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="images/voice-note-cafe.jpg" alt="A woman laughing as she records a voice note in a bright café" width="1200" height="1500"><figcaption><span class="when">A Tuesday in March</span><p>Mum answers this week’s question by voice note over a flat white. Forty minutes on how she met Dad. Nobody had ever asked.</p></figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="images/scan-beach.jpg" alt="A grandfather and granddaughter laughing as they scan a page of the book" width="1200" height="1500"><figcaption><span class="when">The next summer</span><p>The book arrives. Mia scans chapter seven and hears Pop tell it himself, while he sits beside her pretending not to be proud.</p></figcaption></figure>
+    </div>
+  </div>
+</section>
 
 <section>
   <div class="wrap qs">
@@ -693,7 +755,7 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
 </section>
 
 <div class="cta" id="waitlist" style="scroll-margin-top:80px">
-  <div class="ph"><img loading="lazy" src="images/gift-christmas.jpg" alt="A son giving his dad a Heartloom gift box at a sunny backyard Christmas lunch, the family laughing around the table" width="2000" height="1125" style="object-position:62% 50%"></div>
+  <div class="ph"><img loading="lazy" src="images/dinner-listening.jpg" alt="A grandmother, her son and granddaughter laughing at a candlelit dinner table as they listen to a chapter of their Heartloom book" width="2400" height="1350" style="object-position:72% 50%"></div>
   <div class="txt">
     <div class="kicker">The waitlist</div>
     <h2 style="margin-top:18px">Start the conversation. <em>We’ll handle the rest.</em></h2>
@@ -801,7 +863,7 @@ document.querySelectorAll('form.wl').forEach(function(f){
 <script>
 (function(){
   var nav=document.getElementById('nav');
-  addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>10);},{passive:true});
+  addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>40);},{passive:true});
   var els=document.querySelectorAll('.rv');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
   var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
