@@ -461,11 +461,33 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
   .nav .btn{box-shadow:inset 0 0 0 1px rgba(244,239,230,.7)}
   .scenes p{font-size:22px}
 }
+/* gold founding plaque */
+:root{--gold:#C6A45E;--gold-l:#EBDDB0;--gold-d:#94743A;--foil:linear-gradient(100deg,#94743A 0%,#C6A45E 22%,#EBDDB0 46%,#C6A45E 64%,#A8853F 82%,#D9C189 100%)}
+.plaque{display:block;position:relative;background:var(--foil);color:var(--ink);text-decoration:none;text-align:center;font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;line-height:1.4;padding:11px 20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(0,0,0,.18)}
+.plaque::before{content:"";position:absolute;inset:4px;border:1px solid rgba(20,24,43,.28);pointer-events:none}
+.plaque .pl-in{display:inline-flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center}
+.plaque img{width:20px;height:auto}
+.plaque b{font-weight:600}
+.plaque .sep{width:4px;height:4px;background:var(--ink);transform:rotate(45deg);opacity:.6}
+.plaque .go{border-bottom:1px solid currentColor;padding-bottom:1px}
+.plaque .sm{display:none}
+.plaque:hover .go{border-color:transparent}
+@media (max-width:760px){.plaque{font-size:10px;letter-spacing:.16em;padding:10px 14px}.plaque .lg{display:none}.plaque .sm{display:inline}.plaque .sep{display:none}.plaque img{width:16px}.plaque .go{display:none}.plaque .pl-in{gap:10px;flex-wrap:nowrap}.seal{max-width:250px}.seal .cap{font-size:9px;letter-spacing:.24em}.seal .num{font-size:90px}}
+.offer .kicker{color:var(--gold)}
+.offer h2 em{background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.seal{border:0;background:radial-gradient(circle at 50% 42%,#1D2238 0%,#14182B 70%);box-shadow:0 0 0 2px #14182B,0 0 0 3px var(--gold),0 30px 80px rgba(0,0,0,.45)}
+.seal::after{content:"";position:absolute;inset:0;border-radius:50%;padding:6px;background:var(--foil);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.seal::before{border-color:rgba(198,164,94,.55);inset:18px}
+.seal .num{background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.seal .cap{color:var(--gold-l)}
+.seal img{opacity:1}
+.offer .btn.hot{background:var(--foil);color:var(--ink);box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
 </style>
 </head>
 <body id="top">
 
 <header class="nav" id="nav">
+  <a class="plaque" href="#founding"><span class="pl-in"><img src="images/monogram-ink.svg" alt=""><span><b>Founding offer</b></span><span class="sep"></span><span class="lg">The first five families on our waitlist receive 50% off</span><span class="sm">First five families · 50% off</span><span class="sep"></span><span class="go">Claim your place</span></span></a>
   <div class="wrap in">
     <nav class="links" aria-label="Main"><a href="#how">How it works</a><a href="#book">The book</a><a href="#pricing">Pricing</a><a href="/gift/">Gifting</a></nav>
     <a class="logo" href="#top" aria-label="Heartloom Life Stories home"><img class="wm-bone" src="images/wordmark-bone.svg" alt="Heartloom"><img class="wm-ink" src="images/wordmark-ink.svg" alt=""><span>Life Stories</span></a>
@@ -477,7 +499,6 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
   <img class="bg" src="images/hero-cinematic.jpg" alt="A daughter laughing with her father on a Queensland verandah at golden hour as he tells a story, a midnight linen Heartloom book on the table beside them" width="2400" height="1350" fetchpriority="high">
   <div class="shade"></div>
   <div class="wrap inner">
-    <a class="pill" href="#founding"><span class="dot"></span>Founding offer · 50% off for the first five families</a>
     <h1>The stories you grew up on. <em>In their voice. Forever.</em></h1>
     <p class="lead">Heartloom Life Stories captures the people you love in their own words and their own voice, then binds it all into a linen heirloom where every chapter can still be heard.</p>
     <div class="ctas">
@@ -702,7 +723,7 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
 
 <section class="offer" id="founding">
   <div class="wrap offer-in">
-    <div class="seal rv"><img src="images/crest-bone.svg" alt=""><div class="num">5</div><div class="cap">Founding places</div></div>
+    <div class="seal rv"><img src="images/crest-gold.svg" alt=""><div class="num">5</div><div class="cap">Founding places</div></div>
     <div class="rv">
       <div class="kicker">The founding families · Opening January 2027</div>
       <h2 style="margin:20px 0 24px">The first five families on our waitlist receive <em>50% off.</em></h2>
