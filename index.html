@@ -482,6 +482,9 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
 .seal .cap{color:var(--gold-l)}
 .seal img{opacity:1}
 .offer .btn.hot{background:var(--foil);color:var(--ink);box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+#try .bubble.arrive{animation:arrive .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes arrive{0%{opacity:0;transform:translateY(18px) scale(.96)}60%{opacity:1}100%{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#try .bubble.arrive{animation:none}}
 </style>
 </head>
 <body id="top">
@@ -882,7 +885,17 @@ document.querySelectorAll('form.wl').forEach(function(f){
     document.getElementById('tryh').textContent=S[cur][0];
     document.getElementById('tryp').textContent=S[cur][1];
   }
-  root.querySelectorAll('.picks button').forEach(function(b){b.addEventListener('click',function(){fill(+b.getAttribute('data-q'));go(0);});});
+  function focusDemo(){
+    var stacked=matchMedia('(max-width:1080px)').matches;
+    var t=stacked?document.querySelector('#try .trycap'):root.querySelector('.demo');
+    var nav=document.getElementById('nav'),top=nav?nav.getBoundingClientRect().bottom:0;
+    var r=t.getBoundingClientRect(),y;
+    if(stacked){y=scrollY+r.top-top-12;}
+    else{if(r.top>=top+8&&r.bottom<=innerHeight-8)return;y=scrollY+r.top-top-Math.max(12,(innerHeight-top-r.height)/2);}
+    scrollTo({top:Math.max(0,y),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  }
+  function arrive(){var b=root.querySelector('.dstep .bubble');if(!b)return;b.classList.remove('arrive');void b.offsetWidth;b.classList.add('arrive');}
+  root.querySelectorAll('.picks button').forEach(function(b){b.addEventListener('click',function(){fill(+b.getAttribute('data-q'));go(0);focusDemo();setTimeout(arrive,350);});});
   prev.addEventListener('click',function(){go(cur-1);});
   next.addEventListener('click',function(){go(cur+1);});
   fill(0); go(0);
