@@ -791,7 +791,7 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
     <div class="kicker">The waitlist</div>
     <h2 style="margin-top:18px">Start the conversation. <em>We’ll handle the rest.</em></h2>
     <p class="lead">Heartloom opens in January 2027. Join the waitlist to be first in line, and if you’re among the first five families, your order is half price.</p>
-    <form class="wl" action="https://formsubmit.co/reginal.ram@gmail.com" method="POST">
+    <form class="wl" action="https://formsubmit.co/hello@heartloom.com.au" method="POST">
       <input type="hidden" name="_subject" value="New Heartloom waitlist sign-up">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_captcha" value="false">
@@ -834,7 +834,7 @@ document.querySelectorAll('form.wl').forEach(function(f){
     e.preventDefault();
     var b=f.querySelector('button'); b.disabled=true; b.textContent='Sending…';
     var data=Object.fromEntries(new FormData(f).entries());
-    fetch('https://formsubmit.co/ajax/reginal.ram@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+    fetch('https://formsubmit.co/ajax/hello@heartloom.com.au',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
       .then(function(r){if(!r.ok)throw 0; f.classList.add('sent'); plausible('Waitlist signup');})
       .catch(function(){b.disabled=false; b.textContent='Join the waitlist'; plausible('Waitlist signup'); f.submit();});
   });
