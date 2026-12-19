@@ -10,14 +10,14 @@
 <meta property="og:url" content="https://heartloom.com.au/">
 <meta property="og:title" content="Heartloom Life Stories — A life, kept for generations">
 <meta property="og:description" content="Their story, in their own words and voice, bound into a linen hardcover heirloom for the generations to come.">
-<meta property="og:image" content="https://heartloom.com.au/images/hero-mum-dad.jpg">
+<meta property="og:image" content="https://heartloom.com.au/images/hero-cinematic.jpg">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1350">
-<meta property="og:image:alt" content="A midnight linen Heartloom book titled Mum &amp; Dad, The Story of Us, with their wedding photograph on the cover">
+<meta property="og:image:alt" content="A daughter laughing with her father on a Queensland verandah at golden hour as he tells a story">
 <meta property="og:site_name" content="Heartloom Life Stories">
 <meta property="og:locale" content="en_AU">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#14182B">
+<meta name="theme-color" content="#FBF7F1">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script type="application/ld+json">
@@ -29,495 +29,520 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#14182B;--bone:#F4EFE6;--paper:#FBF8F3;--stone:#E4DCCF;--rule:#D9D1C3;--pewter:#8E8A83;--muted:#4A4D5E;--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:Jost,system-ui,-apple-system,sans-serif}
+:root{
+  --ink:#14182B;--ink-2:#2A2E44;--cream:#F4EFE6;--paper:#FBF8F3;--sand:#ECE5D9;--line:#D9D1C3;--muted:#4A4D5E;--soft:#8E8A83;
+  --apricot:#14182B;--apricot-d:#6E6A63;--peach:#ECE5D9;--sky:#E4DCCF;--sky-d:#8E8A83;--hot-fg:#F4EFE6;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:Jost,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --r:2px;--r-sm:2px
+}
+#try,.plan.dark,.cta,.card.clare,.offer{--apricot:#F4EFE6;--apricot-d:#C9C6BE;--hot-fg:#14182B}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bone);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:18px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
-.eyebrow{font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--pewter)}
-.on-dark .eyebrow{color:#B9B6AE}
-h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.05;letter-spacing:-.01em;margin:0}
-h2{font-size:clamp(40px,5vw,68px)}
-h3{font-size:30px;font-weight:400;line-height:1.15}
-.lead{font-size:20px;line-height:1.7;color:var(--muted);max-width:640px}
-.on-dark{background:var(--ink);color:var(--bone)}
-.on-dark .lead{color:#C9C6BE}
-.btn{display:inline-block;font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;padding:19px 40px;border:1px solid var(--ink);background:var(--ink);color:var(--bone);transition:background .3s,color .3s}
-.btn:hover{background:transparent;color:var(--ink)}
-.btn.light{background:var(--bone);color:var(--ink);border-color:var(--bone)}
-.btn.light:hover{background:transparent;color:var(--bone)}
-.btn.ghost{background:transparent;color:var(--ink)}
-.btn.ghost:hover{background:var(--ink);color:var(--bone)}
-.link{font-size:13px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
-section{padding:140px 0}
-.rule{height:1px;background:var(--rule);border:0;margin:0}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.02;letter-spacing:-.01em;margin:0}
+b,strong{font-weight:500}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--apricot-d)}
+.faq summary{font-family:var(--serif);font-size:24px!important;font-weight:400!important}
+h2{font-size:clamp(42px,5.4vw,76px)}
+h3{font-size:30px;line-height:1.08}
+p{margin:0}
+.lead{font-size:19px;line-height:1.6;color:var(--muted);max-width:600px}
+.pill{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;padding:9px 16px 9px 12px;border-radius:2px;background:#fff;border:1px solid var(--line);color:var(--ink)}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:var(--apricot);box-shadow:none}
+.kicker{font-size:12px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--apricot-d)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;padding:19px 36px;border-radius:2px;border:0;background:var(--ink);color:#fff;cursor:pointer;white-space:nowrap;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.btn.hot{background:var(--apricot);color:var(--hot-fg)}
+.btn.hot:hover{background:transparent;color:var(--apricot);box-shadow:inset 0 0 0 1px var(--apricot)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.white{background:#fff;color:var(--ink)}
+.btn .arr{transition:transform .2s}.btn:hover .arr{transform:translateX(3px)}
+section{padding:120px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:56px}
+.sec-head h2{max-width:760px}
+.sec-head .lead{max-width:420px}
+.vh{position:absolute;left:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-/* header */
-.top{position:absolute;top:0;left:0;right:0;z-index:5;color:var(--bone)}
-.top .bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:28px 40px;font-size:12px;font-weight:400;letter-spacing:.24em;text-transform:uppercase}
-.top nav{display:flex;gap:34px}
-.top nav a{text-decoration:none;opacity:.9}
-.top nav a:hover{opacity:1}
-.top .right{display:flex;gap:34px;justify-content:flex-end;align-items:center}
-.top .begin{border:1px solid rgba(244,239,230,.7);padding:12px 22px;text-decoration:none}
-.top .begin:hover{background:var(--bone);color:var(--ink)}
-.top .logo{display:flex;flex-direction:column;align-items:center;text-decoration:none}
-.top .logo img{height:32px;width:auto}
-.top .logo span,footer .tag{font-family:var(--sans);font-size:10px;font-weight:500;letter-spacing:.42em;text-transform:uppercase;margin-top:8px;padding-left:.42em;opacity:.8}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}*{animation:none!important}}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(251,247,241,.82);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.scrolled{border-color:var(--line)}
+.nav .in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;height:88px}
+.logo{display:flex;flex-direction:column;align-items:center;gap:5px;text-decoration:none}
+.logo img{height:28px;width:auto}
+.logo span{font-size:10px;font-weight:500;letter-spacing:.42em;margin-right:-.42em;text-transform:uppercase;color:var(--soft)}
+.nav .links{display:flex;gap:30px;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase}
+.nav .links a{text-decoration:none;opacity:.8}.nav .links a:hover{opacity:1}
+.nav .right{display:flex;justify-content:flex-end}
+.nav .btn{padding:13px 22px;font-size:11px}
 
 /* hero */
-.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;justify-content:flex-start;text-align:left;color:var(--bone);background:var(--ink);overflow:hidden;padding:0}
-.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:88% 55%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,24,43,.82) 0%,rgba(20,24,43,.45) 45%,rgba(20,24,43,.05) 75%),linear-gradient(180deg,rgba(20,24,43,.65) 0%,rgba(20,24,43,0) 25%,rgba(20,24,43,0) 70%,rgba(20,24,43,.55) 100%)}
-.hero .inner{position:relative;z-index:2;padding:150px 6vw 12vh;max-width:820px}
-.hero h1{max-width:760px}
-.hero h1{font-size:clamp(36px,4.4vw,66px);line-height:1.12;margin:24px 0 38px}
-.hero .note{margin-top:20px;font-size:14px;letter-spacing:.08em;opacity:.8}
+.hero{padding:56px 0 90px;position:relative;overflow-x:clip}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.hero h1{font-size:clamp(54px,7.4vw,112px);line-height:.95;margin:26px 0 28px}
+.hero .lead{font-size:20px;margin-bottom:36px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero .fine{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;color:var(--muted)}
+.hero .fine span{display:inline-flex;align-items:center;gap:7px}
+.hero .fine svg{width:16px;height:16px;color:var(--apricot-d)}
+.hero-vis{position:relative}
+.hero-vis .ph{border-radius:2px;overflow:hidden;aspect-ratio:4/5;background:var(--sand);box-shadow:0 40px 80px -50px rgba(20,24,43,.5)}
+.hero-vis .ph img{width:100%;height:100%;object-fit:cover}
+.blob{display:none;position:absolute;border-radius:50%;filter:blur(60px);z-index:-1}
+.blob.a{width:420px;height:420px;background:var(--peach);top:-60px;right:-80px}
+.blob.b{width:360px;height:360px;background:var(--sky);bottom:-80px;left:-120px}
+.float{position:absolute;background:#fff;border-radius:2px;box-shadow:0 24px 48px -20px rgba(20,24,43,.35);padding:16px 18px;font-size:13px}
+.float.vn{left:-48px;bottom:70px;width:270px;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center}
+.float.vn .play{width:44px;height:44px;border-radius:50%;background:var(--apricot);display:flex;align-items:center;justify-content:center}
+.float.vn .play::after{content:"";border-left:12px solid var(--hot-fg);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
+.float .who{font-weight:600;font-size:14px}
+.float .meta{color:var(--soft);font-size:12px}
+.float .q{grid-column:1/-1;font-family:var(--serif);font-size:19px;line-height:1.25;color:var(--ink)}
+.float.ch{right:-28px;top:56px;animation-delay:-3s;display:flex;align-items:center;gap:10px;font-weight:600}
+.float.ch i{width:34px;height:34px;border-radius:2px;background:var(--sky);display:flex;align-items:center;justify-content:center;font-style:normal;font-family:var(--serif);font-size:18px}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.wv{display:flex;gap:3px;align-items:center;height:22px}
+.wv i{width:3px;border-radius:2px;background:var(--ink);animation:wave 1.1s ease-in-out infinite alternate;transform-origin:center}
+.wv i:nth-child(2n){animation-delay:.25s}.wv i:nth-child(3n){animation-delay:.5s}.wv i:nth-child(5n){animation-delay:.7s}
+@keyframes wave{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
 
-/* statement */
-.statement{text-align:center;padding:160px 0}
-.statement img{width:84px;margin:0 auto 40px}
-.statement p.q{font-family:var(--serif);font-weight:300;font-size:clamp(34px,4.2vw,56px);line-height:1.2;margin:0 auto;max-width:900px}
-.statement p.q em{font-style:italic}
-.statement p.s{margin:32px auto 0;max-width:600px;color:var(--muted);font-size:19px}
-.statement .mission{margin:64px auto 0;max-width:620px;padding-top:44px;border-top:1px solid var(--stone)}
-.statement .mission p{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(24px,2.6vw,32px);line-height:1.35;margin:18px 0 0}
-.statement .mission small{display:block;margin-top:18px;font-size:14px;letter-spacing:.06em;color:var(--pewter)}
+/* ticker */
+.ticker{overflow:hidden;padding:24px 0;background:var(--ink);color:var(--cream)}
+.ticker .track{display:flex;width:max-content;animation:tick 60s linear infinite}
+.ticker ul{display:flex;gap:14px;list-style:none;margin:0;padding:0 7px}
+.ticker li{white-space:nowrap;font-family:var(--serif);font-style:italic;font-weight:300;font-size:26px;display:flex;align-items:center;gap:14px}
+.ticker li::after{content:"";width:5px;height:5px;transform:rotate(45deg);background:#8E8A83;margin-left:6px}
+@keyframes tick{to{transform:translateX(-50%)}}
 
-/* legacy */
-.timeline{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid rgba(244,239,230,.25)}
-.timeline div{padding:34px 28px 0 0}
-.timeline .yr{font-family:var(--serif);font-size:54px;font-weight:300;line-height:1}
-.timeline p{margin:14px 0 0;color:#C9C6BE;font-size:16px;line-height:1.6}
-.timeline img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin:0 0 4px;-webkit-mask-image:radial-gradient(ellipse 78% 76% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 78% 76% at 50% 50%,#000 60%,transparent 100%)}
-.promise .pi{display:block;width:44px;height:44px;margin:0 0 26px;color:#D8D2C6;opacity:.9}
-.promise{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(244,239,230,.18);border:1px solid rgba(244,239,230,.18);margin-top:110px}
-.promise>div{background:var(--ink);padding:40px 32px}
-.promise h3{font-size:26px;margin:14px 0 12px}
-.promise p{margin:0;color:#C9C6BE;font-size:16px;line-height:1.65}
-
-/* heirloom gallery */
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:64px}
-.head .lead{max-width:480px}
-.gallery{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:0 40px 10px;margin:0 auto;max-width:1600px}
-.gallery::-webkit-scrollbar{display:none}
-.gallery figure{flex:0 0 auto;margin:0;scroll-snap-align:start}
-.gallery figure img{height:560px;width:auto;max-width:86vw;object-fit:cover}
-.gallery figcaption{margin-top:16px;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--pewter)}
-.specs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:72px;margin-top:100px;padding-top:72px;border-top:1px solid var(--rule)}
-.specs .intro h3{font-size:clamp(32px,3.2vw,44px);font-weight:300;line-height:1.1;margin:22px 0 22px}
-.specs .intro p{margin:0 0 34px;font-size:16px;line-height:1.7;color:var(--muted)}
-.specs .linens{display:flex;gap:22px;flex-wrap:wrap}
-.specs .linens span{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
-.specs .linens i{width:26px;height:26px;border-radius:50%;border:1px solid rgba(20,24,43,.25);background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.07) 0 1px,transparent 1px 3px),repeating-linear-gradient(-45deg,rgba(0,0,0,.06) 0 1px,transparent 1px 3px)}
-.specs .box{margin-top:38px;padding-top:24px;border-top:1px solid var(--rule);font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--pewter);line-height:2}
-.specs .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);align-self:start}
-.specs .grid>div{background:var(--paper);padding:34px 28px 36px}
-.specs .si{display:block;width:40px;height:40px;color:var(--ink);opacity:.8;margin-bottom:22px}
-.specs strong{display:block;font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.2;margin-bottom:10px}
-.specs .grid span{display:block;font-size:15px;color:var(--muted);line-height:1.65}
-.swipe-m{display:none}
-.swipe{margin:18px 40px 0;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--pewter)}
-
-/* app */
-.split{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
-.feat{list-style:none;margin:48px 0 0;padding:0;border-top:1px solid var(--rule)}
-.feat li{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--rule)}
-.feat b{font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;padding-top:5px}
-.feat span{font-size:17px;color:var(--muted);line-height:1.6}
-.phones{display:flex;gap:12px;justify-content:safe center;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:10px 4px 30px}
-.phones::-webkit-scrollbar{display:none}
-.phone{flex:0 0 auto;width:172px;height:384px;background:var(--ink);border-radius:38px;padding:10px;box-shadow:0 40px 60px -30px rgba(20,24,43,.55);scroll-snap-align:center}
-.phone:nth-child(2){margin-top:44px}
-.screen{width:100%;height:100%;background:var(--paper);border-radius:30px;overflow:hidden;padding:26px 14px 16px;display:flex;flex-direction:column;gap:12px;font-size:12px;line-height:1.5}
-.screen .t{font-family:var(--serif);font-size:19px;line-height:1.15}
-.screen .k{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--pewter)}
-.screen .card{background:var(--bone);padding:12px;font-size:11px;color:var(--muted)}
-.rec{flex-shrink:0;margin:auto auto 0;width:66px;height:66px;border-radius:50%;border:1px solid var(--ink);display:flex;align-items:center;justify-content:center}
-.rec i{width:20px;height:20px;background:var(--ink)}
-.wave{display:flex;gap:3px;justify-content:center;align-items:center;height:28px}
-.wave i{width:2px;background:var(--ink)}
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
-.tiles i{aspect-ratio:1;background:var(--stone)}
-.tiles i:nth-child(2n){background:#D4CBBB}
-.stores{display:flex;gap:28px;align-items:center;margin-top:44px}
-.stores img{width:76px;height:76px}
-.stores span{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--pewter);line-height:2}
-
-/* ways */
-.ways{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:64px}
-.ways div{background:var(--paper);padding:40px 34px}
-.ways p{margin:12px 0 0;color:var(--muted);font-size:16px}
-.ways .lead-way{background:#fff}
-.ways .tag{display:inline-block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--paper);background:var(--ink);border-radius:999px;padding:5px 11px;margin-bottom:16px}
-.callimg{display:grid;grid-template-columns:1.1fr 1fr;gap:80px;align-items:center}
-.callimg img{width:100%;aspect-ratio:4/3;object-fit:cover}
+/* never heard */
+.qs{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.qs .stack{display:flex;flex-wrap:wrap;gap:12px}
+.qs .stack span{font-family:var(--serif);font-style:italic;font-size:25px;line-height:1.2;padding:14px 22px;border-radius:2px;background:#fff;border:1px solid var(--line);transition:background .3s,transform .3s}
+.qs .stack span:nth-child(3n+1){background:var(--peach);border-color:transparent}
+.qs .stack span:nth-child(4n+2){background:var(--sky);border-color:transparent}
+.qs .stack span:hover{background:var(--ink)!important;color:var(--cream)}
+.qs p.lead{margin-top:26px}
 
 /* steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin-top:80px}
-.steps .n{font-family:var(--serif);font-size:44px;font-weight:300;line-height:1;padding-bottom:22px;border-bottom:1px solid var(--rule);margin-bottom:22px}
-.steps h3{font-size:24px;margin-bottom:10px}
-.steps p{margin:0;font-size:16px;color:var(--muted);line-height:1.65}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{border-radius:var(--r);padding:34px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:14px;min-height:340px}
+.step .n{font-family:var(--serif);font-size:22px;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--ink);color:#fff;margin-bottom:auto}
+.step:nth-child(2){background:var(--peach);border-color:transparent}
+.step:nth-child(3){background:var(--sky);border-color:transparent}
+.step h3{font-size:36px;margin-top:40px}
+.step p{color:var(--ink-2)}
 
-/* offer */
-.offer{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:72px}
-.offer div{background:var(--paper);padding:42px 36px}
-.offer .q{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--pewter);margin:0 0 18px}
-.offer h3{font-size:27px;margin-bottom:12px}
-.offer p{margin:0;font-size:16px;color:var(--muted);line-height:1.65}
-.team{margin-top:80px;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;align-items:center;padding:56px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.team p{font-family:var(--serif);font-weight:300;font-size:clamp(26px,2.8vw,36px);line-height:1.3;margin:0;max-width:820px}
-
-/* layouts */
-.layouts{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:72px}
-.spread{background:var(--paper);aspect-ratio:3/2;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 30px 40px -30px rgba(20,24,43,.45);position:relative}
-.spread::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(180deg,rgba(0,0,0,.06),rgba(0,0,0,.16),rgba(0,0,0,.06))}
-.spread .pg{padding:12px;display:flex;flex-direction:column;gap:5px;overflow:hidden}
-.spread .pg img{width:100%;height:100%;object-fit:cover}
-.spread .ttl{font-family:var(--serif);font-size:12px}
-.spread .ln{height:3px;background:#DED6C8}
-.spread .full{grid-column:1/-1;padding:0}
-.spread .full img{width:100%;height:100%;object-fit:cover}
-.layouts h3{font-size:22px;margin:22px 0 6px}
-.layouts p{margin:0;font-size:15px;color:var(--muted);line-height:1.6}
-
-/* languages */
-.langs{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 34px;margin-top:44px;font-family:var(--serif);font-size:26px;color:var(--muted)}
-
-/* pricing */
-.plans{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(244,239,230,.2);border:1px solid rgba(244,239,230,.2);margin-top:72px}
-.plan{background:var(--ink);padding:56px 52px;display:flex;flex-direction:column}
-.plan .price{font-family:var(--serif);font-size:72px;font-weight:300;line-height:1;margin:22px 0 6px}
-.plan ul{list-style:none;padding:0;margin:34px 0 44px;border-top:1px solid rgba(244,239,230,.2)}
-.plan li{padding:14px 0;border-bottom:1px solid rgba(244,239,230,.2);font-size:16px;color:#D8D4CC}
-.plan .btn{margin-top:auto;text-align:center}
-.plans-note{margin-top:30px;text-align:center;font-size:14px;letter-spacing:.06em;color:#B9B6AE}
-
-/* faq */
-.faq{max-width:860px;margin:64px auto 0;border-top:1px solid var(--rule)}
-.faq details{border-bottom:1px solid var(--rule);padding:28px 0}
-.faq summary{cursor:pointer;list-style:none;font-family:var(--serif);font-size:26px;font-weight:400;display:flex;justify-content:space-between;gap:20px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-family:var(--sans);font-weight:300;font-size:26px;line-height:1}
-.faq details[open] summary::after{content:"–"}
-.faq p{margin:16px 0 0;color:var(--muted);font-size:17px}
-
-/* final */
-.final{display:grid;grid-template-columns:1fr 1fr;min-height:720px}
-.final img{width:100%;height:100%;object-fit:cover}
-.final .txt{display:flex;flex-direction:column;justify-content:center;padding:100px 80px}
-.final .txt img{width:72px;height:auto;margin-bottom:40px}
-footer{padding:80px 0 60px;text-align:center}
-footer .wm{width:220px;margin:0 auto 28px}
-footer .links{display:flex;flex-wrap:wrap;gap:12px 36px;justify-content:center;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
-footer .links a{text-decoration:none;color:var(--muted)}
-footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);letter-spacing:.04em}
-
-
-/* occasions marquee */
-.marquee{overflow:hidden;background:var(--bone);border-bottom:1px solid var(--rule);padding:30px 0;position:relative}
-.marquee::before,.marquee::after{content:"";position:absolute;top:0;bottom:0;width:120px;z-index:2;pointer-events:none}
-.marquee::before{left:0;background:linear-gradient(90deg,var(--bone),rgba(244,239,230,0))}
-.marquee::after{right:0;background:linear-gradient(270deg,var(--bone),rgba(244,239,230,0))}
-.marquee .track{display:flex;width:max-content;animation:hl-marquee 80s linear infinite}
-.marquee:hover .track{animation-play-state:paused}
-.marquee ul{display:flex;align-items:center;list-style:none;margin:0;padding:0}
-.marquee li{font-family:var(--serif);font-style:italic;font-weight:300;font-size:30px;white-space:nowrap;display:flex;align-items:center}
-.marquee li::after{content:"✦";font-style:normal;font-size:11px;color:var(--pewter);margin:0 34px}
-.marquee .label{position:absolute;left:40px;top:-11px;background:var(--bone);padding:0 12px;z-index:3}
-@keyframes hl-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion: reduce){.marquee .track{animation:none;width:auto;flex-wrap:wrap;justify-content:center;padding:0 24px}.marquee ul+ul{display:none}.marquee ul{flex-wrap:wrap;justify-content:center;row-gap:10px}}
-
-/* waitlist */
-.wl{margin-top:8px;display:grid;gap:14px;max-width:520px}
-.wl .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.wl input,.wl select{width:100%;font:inherit;font-size:16px;font-weight:300;color:var(--bone);background:transparent;border:0;border-bottom:1px solid rgba(244,239,230,.45);padding:14px 2px;border-radius:0;-webkit-appearance:none;appearance:none}
-.wl select{background-image:linear-gradient(45deg,transparent 50%,#C9C6BE 50%),linear-gradient(135deg,#C9C6BE 50%,transparent 50%);background-position:calc(100% - 14px) 50%,calc(100% - 9px) 50%;background-size:5px 5px;background-repeat:no-repeat}
-.wl select option{color:var(--ink)}
-.wl input::placeholder{color:#A9A69F}
-.wl input:focus,.wl select:focus{outline:none;border-bottom-color:var(--bone)}
-.wl button{margin-top:18px;justify-self:start;cursor:pointer}
-.wl small{font-size:13px;color:#A9A69F;letter-spacing:.02em}
-.wl-done{display:none;font-family:var(--serif);font-size:30px;line-height:1.3}
-.wl.sent{display:none}.wl.sent+.wl-done{display:block}
-.vh{position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.wl{position:relative}
-/* try it */
-.try{display:grid;grid-template-columns:1fr 340px;gap:80px;align-items:center;margin-top:64px}
-.picks{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
-.picks button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--rule);font-family:var(--serif);font-size:26px;line-height:1.25;color:var(--muted);transition:color .3s}
-.picks button i{font-style:normal;font-size:16px;color:var(--pewter)}
-.picks button:hover,.picks button[aria-pressed="true"]{color:var(--ink)}
-.picks button[aria-pressed="true"] i{color:var(--ink)}
-.picks button:focus-visible{outline:1px solid var(--ink);outline-offset:6px}
-.trycap{margin-top:34px;min-height:96px}
-.trycap .eyebrow{display:block;margin-bottom:10px}
-.trycap h3{font-size:30px;margin:0 0 8px}
-.trycap p{margin:0;font-size:16px;color:var(--muted)}
-.demo{width:340px;height:640px;background:var(--ink);border-radius:52px;padding:12px;box-shadow:0 50px 70px -40px rgba(20,24,43,.6);position:relative}
-.dscreen{width:100%;height:100%;border-radius:42px;overflow:hidden;background:var(--paper);position:relative}
+/* try (interactive) */
+#try{background:var(--ink);color:var(--cream)}
+#try .lead{color:#B9BDD0}
+#try h2 em{color:var(--apricot)}
+.try{display:grid;grid-template-columns:1fr 340px;gap:80px;align-items:center;margin-top:56px}
+.picks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.picks button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:center;padding:18px 22px;border-radius:2px;background:rgba(255,255,255,.06);font-family:var(--serif);font-size:25px;line-height:1.2;color:#C9CCDA;transition:background .25s,color .25s}
+.picks button i{font-style:normal;font-family:var(--sans);font-size:13px;font-weight:600;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.1);color:#fff}
+.picks button:hover{background:rgba(255,255,255,.1);color:#fff}
+.picks button[aria-pressed="true"]{background:var(--cream);color:var(--ink)}
+.picks button[aria-pressed="true"] i{background:var(--ink);color:#fff}
+.picks button:focus-visible{outline:2px solid var(--apricot);outline-offset:4px}
+.trycap{margin-top:30px;min-height:110px}
+.trycap .eyebrow{display:block;margin-bottom:8px;font-size:12px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--apricot)}
+.trycap h3{font-size:32px;margin:0 0 8px}
+.trycap p{color:#B9BDD0;font-size:16px}
+.demo{width:340px;height:640px;background:#0B0E1C;border-radius:52px;padding:12px;box-shadow:0 50px 90px -30px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.08);position:relative;color:var(--ink)}
+.dscreen{width:100%;height:100%;border-radius:42px;overflow:hidden;background:var(--cream);position:relative}
 .bars{position:absolute;top:22px;left:26px;right:26px;display:flex;gap:5px;z-index:2}
-.bars i{flex:1;height:2px;background:var(--rule)}
+.bars i{flex:1;height:3px;border-radius:2px;background:var(--line)}
 .bars i.on{background:var(--ink)}
 .dstep{position:absolute;inset:0;padding:58px 24px 90px;display:flex;flex-direction:column;gap:14px;opacity:0;visibility:hidden;transition:opacity .5s}
 .dstep.on{opacity:1;visibility:visible}
-.dstep .k{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--pewter)}
-.dstep .t{font-family:var(--serif);font-size:25px;line-height:1.2}
-.dstep img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.dstep .k{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.dstep .t{font-family:var(--serif);font-size:26px;line-height:1.15}
+.dstep img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
 .clock{font-family:var(--serif);font-weight:300;font-size:72px;line-height:1;text-align:center;margin-top:30px}
-.bubble{background:var(--stone);padding:16px 18px;font-size:14px;line-height:1.55;color:var(--ink);margin-top:auto}
-.bubble small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--pewter);margin-bottom:8px}
-.bubble b{font-family:var(--serif);font-weight:400;font-size:19px;display:block;margin:4px 0}
+.bubble{background:#fff;border-radius:2px;box-shadow:0 10px 30px -14px rgba(20,24,43,.3);padding:16px 18px;font-size:14px;line-height:1.5;margin-top:auto}
+.bubble small{display:block;font-size:10px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-bottom:6px}
+.bubble b{font-family:var(--serif);font-weight:400;font-size:20px;display:block;margin:4px 0}
 .drec{margin:auto auto 0;display:flex;flex-direction:column;align-items:center;gap:12px}
-.drec .r{width:72px;height:72px;border-radius:50%;border:1px solid var(--ink);display:flex;align-items:center;justify-content:center}
-.drec .r i{width:22px;height:22px;background:var(--ink)}
-.dstep .wave i{animation:wv 1.2s ease-in-out infinite alternate}
+.drec .r{width:72px;height:72px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px var(--sky)}
+.drec .r i{width:22px;height:22px;border-radius:2px;background:var(--cream)}
+.wave{display:flex;gap:3px;justify-content:center;align-items:center;height:28px}
+.wave i{width:3px;border-radius:2px;background:var(--ink)}
+.dstep .wave i{animation:wave 1.2s ease-in-out infinite alternate}
 .dstep .wave i:nth-child(2n){animation-delay:.3s}.dstep .wave i:nth-child(3n){animation-delay:.6s}
-@keyframes wv{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
-.tx{font-family:var(--serif);font-size:21px;line-height:1.5;margin-top:6px}
-.tx s{color:var(--pewter);text-decoration-thickness:1px}
-.tx2{font-family:var(--serif);font-size:21px;line-height:1.5;border-top:1px solid var(--rule);padding-top:14px}
-.dpage{background:#fff;box-shadow:0 20px 30px -24px rgba(20,24,43,.5);padding:22px 20px;display:flex;flex-direction:column;gap:10px;text-align:center}
+.tx{font-family:var(--serif);font-size:21px;line-height:1.45;margin-top:4px}
+.tx s{color:var(--soft);text-decoration-thickness:1.5px}
+.tx2{font-family:var(--serif);font-size:21px;line-height:1.45;border-top:1px solid var(--line);padding-top:14px}
+.dpage{background:#fff;border-radius:2px;box-shadow:0 20px 30px -24px rgba(20,24,43,.5);padding:22px 20px;display:flex;flex-direction:column;gap:10px;text-align:center}
 .dpage .code{width:40px;height:40px;margin:0 auto;color:var(--ink)}
 .dpage .code.big{width:72px;height:72px}
+.dpage img{border-radius:2px}
 .scanf{position:relative;padding:14px;margin:0 auto}
-.scanf::before{content:"";position:absolute;inset:0;border:1px solid var(--ink);clip-path:polygon(0 0,30% 0,30% 2px,2px 2px,2px 30%,0 30%,0 70%,2px 70%,2px calc(100% - 2px),30% calc(100% - 2px),30% 100%,70% 100%,70% calc(100% - 2px),calc(100% - 2px) calc(100% - 2px),calc(100% - 2px) 70%,100% 70%,100% 30%,calc(100% - 2px) 30%,calc(100% - 2px) 2px,70% 2px,70% 0,100% 0,100% 100%,0 100%)}
-.dpage .t{font-size:20px}
-.dpage p{margin:0;text-align:left;font-family:var(--serif);font-size:15px;line-height:1.5;color:var(--muted)}
-.dpage .pn{font-size:10px;color:var(--pewter)}
-.dplay{margin-top:auto;border:1px solid var(--rule);padding:14px 16px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;font-size:12px;color:var(--pewter)}
+.scanf::before{content:"";position:absolute;inset:0;border:1px solid var(--ink);border-radius:2px;clip-path:polygon(0 0,30% 0,30% 2px,2px 2px,2px 30%,0 30%,0 70%,2px 70%,2px calc(100% - 2px),30% calc(100% - 2px),30% 100%,70% 100%,70% calc(100% - 2px),calc(100% - 2px) calc(100% - 2px),calc(100% - 2px) 70%,100% 70%,100% 30%,calc(100% - 2px) 30%,calc(100% - 2px) 2px,70% 2px,70% 0,100% 0,100% 100%,0 100%)}
+.dpage .t{font-size:21px}
+.dpage p{text-align:left;font-family:var(--serif);font-size:15px;line-height:1.5;color:var(--muted)}
+.dpage .pn{font-size:10px;color:var(--soft)}
+.dplay{margin-top:auto;background:#fff;border-radius:2px;padding:14px 16px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;font-size:12px;color:var(--soft);box-shadow:0 10px 30px -14px rgba(20,24,43,.3)}
 .dplay .pl{width:0;height:0;border-left:11px solid var(--ink);border-top:7px solid transparent;border-bottom:7px solid transparent}
-.dplay .bar{height:2px;background:var(--rule);position:relative}
+.dplay .bar{height:4px;border-radius:2px;background:var(--line);position:relative;overflow:hidden}
 .dplay .bar i{position:absolute;left:0;top:0;bottom:0;width:22%;background:var(--ink)}
 .dnav{position:absolute;bottom:30px;left:0;right:0;display:flex;justify-content:center;gap:10px;z-index:2}
-.dnav button{all:unset;cursor:pointer;width:46px;height:46px;border:1px solid var(--rule);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--ink);background:var(--paper)}
-.dnav button:disabled{opacity:.35;cursor:default}
-.dnav button:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+.dnav button{all:unset;cursor:pointer;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;background:var(--ink)}
+.dnav button:disabled{opacity:.25;cursor:default}
+.dnav button:focus-visible{outline:2px solid var(--apricot);outline-offset:3px}
 
+/* ways (bento) */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(220px,auto);gap:20px}
+.card{border-radius:var(--r);padding:32px;background:#fff;border:1px solid var(--line);position:relative;overflow:hidden;display:flex;flex-direction:column;gap:12px}
+.card p{color:var(--muted)}
+.card .tag{align-self:flex-start;font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;padding:6px 12px;border-radius:2px;background:var(--peach);color:var(--ink)}
+.card.photo{padding:0;border:0}
+.card.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.card.photo .cap{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-radius:2px;padding:14px 16px;display:flex;align-items:center;gap:12px;font-size:14px}
+.card.clare{grid-column:span 7;grid-row:span 2;min-height:560px;background:var(--ink);color:#fff;border:0;padding:44px;justify-content:flex-end}
+.card.clare h3{font-size:clamp(40px,4.2vw,60px)}
+.card.clare p{color:#C3C6D6;max-width:520px;font-size:18px}
+.card.clare .tag{background:var(--cream);color:var(--ink)}
+.card.clare .call{position:absolute;top:40px;right:40px;width:210px;background:#fff;color:var(--ink);border-radius:2px;padding:18px;text-align:center;transform:rotate(3deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.card.clare .call .av{width:60px;height:60px;border-radius:50%;margin:4px auto 10px;background:var(--sky);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:30px}
+.card.clare .call b{display:block;font-size:15px}
+.card.clare .call small{color:var(--soft);font-size:12px}
+.card.clare .call .btns{display:flex;justify-content:center;gap:28px;margin-top:16px}
+.card.clare .call .btns i{width:40px;height:40px;border-radius:50%;background:var(--soft);display:block}
+.card.clare .call .btns i+i{background:var(--ink)}
+.card.cafe{grid-column:span 5;grid-row:span 2;min-height:460px}
+.card.sky{background:var(--sky);border:0}
+.card.peach{background:var(--peach);border:0}
+.card.w4{grid-column:span 4}
+.card .ic{width:46px;height:46px;border-radius:2px;background:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:auto}
+.card .ic svg{width:24px;height:24px}
+.card.sky .ic,.card.peach .ic{background:rgba(255,255,255,.7)}
 
-@media (max-width: 980px){
-  section{padding:100px 0}
-  .wrap{padding:0 24px}
-  .top .bar{grid-template-columns:auto 1fr;padding:20px 22px}
-  .top nav,.top .right .hide-m{display:none}
-  .top .logo{justify-self:start}
-  .top .logo{align-items:flex-start}
-  .top .logo img{height:24px}
-  .top .logo span{font-size:8px;margin-top:6px}
-  .top .begin{padding:10px 14px;font-size:10px;letter-spacing:.18em}
-  .timeline,.promise,.steps,.offer,.ways,.layouts{grid-template-columns:1fr 1fr}
-  .specs{grid-template-columns:1fr;gap:56px}
-  .specs .grid{grid-template-columns:1fr 1fr}
-  .split,.callimg,.final,.plans,.try{grid-template-columns:1fr}
-  .try{gap:56px}
+/* scan feature */
+.scan{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.scan .ph{border-radius:2px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.scan .ph img{width:100%;height:100%;object-fit:cover}
+.scan .ph .badge{position:absolute;top:22px;left:22px;background:#fff;border-radius:2px;padding:10px 16px 10px 10px;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;box-shadow:0 16px 30px -16px rgba(20,24,43,.4)}
+.scan .ph .badge i{width:30px;height:30px;border-radius:50%;background:var(--apricot);display:flex;align-items:center;justify-content:center}
+.scan .ph .badge i::after{content:"";border-left:9px solid var(--hot-fg);border-top:6px solid transparent;border-bottom:6px solid transparent;margin-left:3px}
+.ticks{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:14px}
+.ticks li{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start}
+.ticks li::before{content:"";width:28px;height:28px;border-radius:50%;background:var(--peach) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314182B' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/16px no-repeat}
+.ticks b{font-weight:600}
+
+/* family feed */
+.family{background:var(--sand)}
+.fam{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+.feed{display:flex;flex-direction:column;gap:12px;max-width:520px;margin-left:auto}
+.post{background:#fff;border-radius:2px;padding:16px 18px;display:grid;grid-template-columns:42px 1fr auto;gap:14px;align-items:center;box-shadow:0 18px 40px -28px rgba(20,24,43,.4)}
+.post:nth-child(2){margin-left:40px}.post:nth-child(3){margin-right:30px}.post:nth-child(4){margin-left:60px}
+.av{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:15px}
+.post .txt{font-size:14px;line-height:1.4;color:var(--muted)}
+.post .txt b{color:var(--ink);font-weight:600}
+.post .txt q{display:block;font-family:var(--serif);font-size:19px;color:var(--ink);quotes:"“" "”";margin-top:2px}
+.post time{font-size:12px;color:var(--soft)}
+.post .mini{display:flex;align-items:center;gap:10px;margin-top:8px;background:var(--cream);border-radius:2px;padding:6px 12px 6px 6px;width:max-content}
+.post .mini .p{width:26px;height:26px;border-radius:50%;background:var(--apricot);display:flex;align-items:center;justify-content:center}
+.post .mini .p::after{content:"";border-left:8px solid var(--hot-fg);border-top:5px solid transparent;border-bottom:5px solid transparent;margin-left:2px}
+
+/* book */
+.book{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+.book .hero-img{border-radius:var(--r);overflow:hidden;position:relative;min-height:640px}
+.book .hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.spec{border-radius:var(--r-sm);background:#fff;border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:6px}
+.spec b{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.1}
+.spec span{font-size:15px;color:var(--muted)}
+.spec.wide{grid-column:1/-1;background:var(--ink);color:#fff;border:0;flex-direction:row;align-items:center;justify-content:space-between;gap:20px}
+.spec.wide span{color:#B9BDD0}
+.swatches{display:flex;gap:10px}
+.swatches i{width:38px;height:38px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+#book .more{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
+#book .more figure{margin:0}
+#book .more .ph{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5}
+#book .more figcaption{margin-top:14px;font-size:11px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--soft)}
+#book .more .ph img{width:100%;height:100%;object-fit:cover}
+
+/* languages */
+.langs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:40px}
+.langs span{font-size:16px;font-weight:500;padding:10px 18px;border-radius:2px;background:#fff;border:1px solid var(--line)}
+
+/* promise */
+.promise{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.pr{border-radius:var(--r);padding:30px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:12px;min-height:300px}
+.pr .ic{width:52px;height:52px;border-radius:2px;display:flex;align-items:center;justify-content:center;margin-bottom:36px}
+.pr .ic svg{width:26px;height:26px}
+.pr:nth-child(1) .ic{background:var(--peach)}.pr:nth-child(2) .ic{background:var(--sky)}.pr:nth-child(3) .ic{background:var(--sand)}.pr:nth-child(4) .ic{background:var(--peach)}
+.pr h3{font-size:28px}
+.pr p{color:var(--muted);font-size:16px}
+
+/* pricing */
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1000px;margin:0 auto}
+.plan{border-radius:2px;padding:40px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.plan.dark{background:var(--ink);color:#fff;border:0;position:relative}
+.plan .tag{align-self:flex-start;margin-bottom:18px;font-size:10px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;padding:6px 12px;border-radius:2px;background:var(--cream);color:var(--ink)}
+.plan .who{font-size:14px;font-weight:500;color:var(--soft)}
+.plan.dark .who{color:#9EA3BC}
+.plan h3{font-size:40px;margin:8px 0 18px}
+.plan .price{font-family:var(--serif);font-size:64px;font-weight:300;line-height:1;font-variant-numeric:lining-nums}
+.plan .price small{font-size:16px;font-weight:500;letter-spacing:0;color:var(--soft);margin-left:6px}
+.plan ul{list-style:none;padding:0;margin:28px 0 34px;display:grid;gap:12px;font-size:16px}
+.plan li{display:grid;grid-template-columns:22px 1fr;gap:10px}
+.plan li::before{content:"";width:22px;height:22px;border-radius:50%;margin-top:1px;background:var(--peach) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314182B' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/13px no-repeat}
+.plan.dark li::before{background-color:var(--cream)}
+.plan .btn{margin-top:auto;justify-content:center}
+.plans-note{text-align:center;margin-top:30px;font-size:15px;color:var(--muted)}
+
+/* faq */
+.faqg{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:start}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-size:20px;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex-shrink:0;width:32px;height:32px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314182B' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/16px no-repeat;border:1px solid var(--line);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg);background-color:var(--peach);border-color:transparent}
+.faq details p{padding:0 50px 24px 0;color:var(--muted)}
+
+/* cta */
+.cta{background:var(--ink);color:#fff;overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.cta .ph{position:relative;min-height:560px}
+.cta .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cta .txt{padding:80px 64px;display:flex;flex-direction:column;justify-content:center}
+.cta h2 em{color:var(--apricot)}
+.cta .lead{color:#C3C6D6;margin:20px 0 32px}
+.wl{display:grid;gap:12px}
+.wl .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.wl input,.wl select{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:0;border-radius:2px;padding:17px 18px;appearance:none;-webkit-appearance:none}
+.wl select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314182B' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") right 16px center/18px no-repeat}
+.wl input:focus,.wl select:focus{outline:1px solid var(--cream);outline-offset:3px}
+.wl .btn{justify-content:center;margin-top:4px}
+.wl small{font-size:13px;color:#9EA3BC}
+.wl.sent{display:none}
+.wl-done{display:none;font-family:var(--serif);font-size:30px;line-height:1.2}
+.wl.sent+.wl-done{display:block}
+
+/* footer */
+footer{padding:72px 0 48px}
+footer .in{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}
+footer .wm{height:30px;width:auto}
+footer .tagl{font-family:var(--serif);font-size:26px;line-height:1.2;margin-top:18px;max-width:460px}
+footer .links{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;font-size:15px}
+footer .links a{text-decoration:none;color:var(--muted)}footer .links a:hover{color:var(--ink)}
+footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid var(--line);color:var(--soft);font-size:13px}
+
+/* responsive */
+@media (max-width:1080px){
+  .hero .grid,.qs,.scan,.fam,.book,.faqg,.cta{grid-template-columns:1fr}
+  .hero .grid{gap:48px}
+  .hero-vis{max-width:560px;margin:0 auto;width:100%}
+  .try{grid-template-columns:1fr;gap:56px}
   .demo{margin:0 auto}
-  .ways{grid-template-columns:1fr 1fr}
-  .final .txt{padding:80px 24px}
-  .final > img{height:420px}
-  .gallery{padding:0 24px 10px}
-  .gallery figure img{height:440px}
-  .swipe{margin:18px 24px 0}
-  .plan{padding:44px 30px}
-  .phones{justify-content:flex-start}
-  .marquee li{font-size:24px}
-  .marquee .label{left:24px}
-  .wl .row{grid-template-columns:1fr}
+  .steps,.promise{grid-template-columns:1fr 1fr}
+  .card.clare,.card.cafe{grid-column:span 12}
+  .card.w4{grid-column:span 6}
+  .feed{margin:0}
+  .book .hero-img{min-height:520px}
+  .sec-head{flex-direction:column;align-items:flex-start;gap:20px}
 }
-@media (max-width: 600px){
-  .timeline,.promise,.steps,.offer,.ways,.layouts{grid-template-columns:1fr}
-  .specs{margin-top:72px;padding-top:56px}
-  .specs .grid{grid-template-columns:1fr}
-  .specs .grid>div{display:grid;grid-template-columns:40px 1fr;column-gap:20px;padding:26px 22px}
-  .specs .si{margin:2px 0 0;grid-row:span 2}
-  .specs strong{font-size:23px;margin-bottom:6px}
-  .feat li{grid-template-columns:1fr;gap:6px}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  section{padding:80px 0}
+  .nav .links{display:none}
+  .nav .in{height:72px;grid-template-columns:auto 1fr}
+  .logo{align-items:flex-start}
+  .logo img{height:22px}
+  .logo span{font-size:8px;letter-spacing:.36em}
+  .nav .btn{padding:11px 14px;font-size:10px;letter-spacing:.16em}
+  .hero{padding:28px 0 64px}
+  .hero h1{font-size:clamp(48px,13vw,64px);margin:20px 0}
+  .hero .lead{font-size:18px}
+  .hero .ctas .btn{flex:1 1 auto;justify-content:center;padding:15px 18px}
+  .qs .stack span{font-size:19px;padding:11px 18px}
+  .float.vn{left:-6px;bottom:24px;width:236px}
+  .float.ch{right:-6px;top:20px}
+  .ticker li{font-size:22px}
+  .steps,.promise,.specs,#book .more,.plans{grid-template-columns:1fr}
+  .step,.pr{min-height:0}
+  .step h3{margin-top:24px}
+  
   .demo{width:300px;height:600px}
-  .picks button{font-size:22px}
-  .gallery figure img{height:auto;width:82vw;max-height:520px}
-  .timeline,.promise{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-left:-24px;margin-right:-24px;padding:0 24px;scroll-padding:0 24px}
-  .timeline::-webkit-scrollbar,.promise::-webkit-scrollbar{display:none}
-  .timeline{margin-top:64px;gap:22px;border-top:0}
-  .timeline>div{flex:0 0 80vw;scroll-snap-align:start;padding:0;border-top:1px solid rgba(244,239,230,.25);padding-top:26px}
-  .timeline .yr{font-size:44px}
-  .promise{margin-top:72px;gap:14px;background:none;border:0}
-  .promise>div{flex:0 0 80vw;scroll-snap-align:start;border:1px solid rgba(244,239,230,.18);padding:28px 24px;display:grid;grid-template-columns:40px 1fr;column-gap:16px;align-content:start}
-  .promise .pi{width:40px;height:40px;margin:0;grid-row:1/3;align-self:center}
-  .promise .eyebrow{grid-column:2}
-  .promise h3{grid-column:2;font-size:22px;margin:8px 0 0}
-  .promise p{grid-column:1/-1;margin-top:18px}
-  .swipe-m{display:block;margin:16px 0 0;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--pewter)}
-  .hero .inner{padding:120px 24px 9vh}
-  .hero img.bg{height:66%;object-position:94% 50%}
-  .hero::after{background:linear-gradient(180deg,rgba(20,24,43,.6) 0%,rgba(20,24,43,0) 18%,rgba(20,24,43,0) 46%,rgba(20,24,43,1) 66%,rgba(20,24,43,1) 100%)}
+  .picks button{font-size:21px;padding:14px 16px}
+  .card.w4{grid-column:span 12}
+  .card.clare{padding:28px;padding-top:280px}
+  .card.clare .call{top:28px;right:auto;left:28px}
+  .card.cafe{min-height:420px}
+  .post:nth-child(n){margin:0}
+  .book .hero-img{min-height:420px}
+  .spec.wide{flex-direction:column;align-items:flex-start}
+  .plan{padding:30px}
+  .faqg{gap:24px}
+  .faq summary{font-size:18px}
+  
+  .cta .ph{min-height:300px}
+  .cta .txt{padding:44px 24px}
+  .wl .row{grid-template-columns:1fr}
+  footer .in{grid-template-columns:1fr}
+}
+/* founding offer */
+.offer{background:var(--ink);color:var(--cream);padding:110px 0}
+.offer-in{display:grid;grid-template-columns:360px 1fr;gap:90px;align-items:center}
+.offer .lead{color:#C9C6BE}
+.seal{position:relative;aspect-ratio:1;max-width:360px;border:1px solid rgba(244,239,230,.35);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.seal::before{content:"";position:absolute;inset:12px;border:1px solid rgba(244,239,230,.18);border-radius:50%}
+.seal img{width:46px;opacity:.85;margin-bottom:6px}
+.seal .num{font-family:var(--serif);font-weight:300;font-size:170px;line-height:.9;font-variant-numeric:lining-nums}
+.seal .cap{font-size:11px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:#C9C6BE;margin-top:10px}
+.offer-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:36px}
+.offer-row small{font-size:14px;color:#9EA3BC}
+.plan .found{margin-top:12px;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--soft)}
+.plan.dark .found{color:#C9C6BE}
+@media (max-width:1080px){.offer-in{grid-template-columns:1fr;gap:48px}.seal{max-width:260px;width:100%}.seal .num{font-size:120px}}
+@media (max-width:760px){.offer{padding:80px 0}.seal{max-width:220px;margin:0 auto}.seal .num{font-size:100px}}
+/* cinematic hero */
+.nav{position:fixed;left:0;right:0;background:transparent;color:var(--cream);backdrop-filter:none;-webkit-backdrop-filter:none;transition:background .4s,color .4s,border-color .4s}
+.nav .logo .wm-ink{display:none}
+.nav .logo span{color:rgba(244,239,230,.75)}
+.nav .btn{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1px rgba(244,239,230,.7)}
+.nav .btn:hover{background:var(--cream);color:var(--ink)}
+.nav.scrolled{background:rgba(244,239,230,.94);color:var(--ink);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav.scrolled .logo .wm-bone{display:none}.nav.scrolled .logo .wm-ink{display:block}
+.nav.scrolled .logo span{color:var(--soft)}
+.nav.scrolled .btn{background:var(--ink);color:var(--cream);box-shadow:none}
+.hero{position:relative;min-height:100vh;min-height:100svh;padding:0;display:flex;align-items:flex-end;background:var(--ink);color:var(--cream);overflow:hidden}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%;animation:kb 24s ease-out both}
+@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,24,43,.92) 0%,rgba(20,24,43,.7) 38%,rgba(20,24,43,0) 62%),linear-gradient(0deg,rgba(20,24,43,.7) 0%,rgba(20,24,43,0) 40%)}
+.hero .inner{position:relative;z-index:2;padding-top:160px;padding-bottom:96px;width:100%}
+.hero h1{font-size:clamp(50px,5.6vw,88px);line-height:1;margin:30px 0 28px;max-width:640px}
+.hero h1 em{color:#D9D3C7}
+.hero .lead{font-size:20px;color:#DCD7CE;max-width:560px;margin-bottom:40px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:30px;align-items:center}
+.hero .fine{margin-top:34px;display:flex;flex-wrap:wrap;gap:8px 26px;font-size:13px;letter-spacing:.04em;color:#C9C6BE}
+.hero .fine span{display:inline-flex;align-items:center;gap:8px}
+.hero .fine svg{width:15px;height:15px}
+.hero .pill{background:rgba(244,239,230,.08);border:1px solid rgba(244,239,230,.35);color:var(--cream);text-decoration:none;backdrop-filter:blur(6px)}
+.hero .pill .dot{background:var(--cream)}
+.btn.light{background:var(--cream);color:var(--ink)}
+.btn.light:hover{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1px var(--cream)}
+.link{font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:5px}
+.hero .float.vn{left:auto;right:56px;bottom:96px;z-index:2;color:var(--ink)}
+.float.vn .play{background:var(--ink)}
+.float.vn .play::after{border-left-color:var(--cream)}
+
+/* dream */
+.dream{background:var(--ink);color:var(--cream)}
+.dream .lead{color:#C9C6BE}
+.dream .kicker{color:#C9C6BE}
+.dream h2 em{color:#D9D3C7}
+.scenes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.scenes figure{margin:0;position:relative;aspect-ratio:3/4;overflow:hidden}
+.scenes img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.scenes figure:hover img{transform:scale(1.04)}
+.scenes figure::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,24,43,.97) 0%,rgba(20,24,43,.85) 30%,rgba(20,24,43,.25) 58%,rgba(20,24,43,0) 75%)}
+.scenes figcaption{position:absolute;left:28px;right:28px;bottom:28px;z-index:1}
+.scenes .when{display:block;font-size:11px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:#C9C6BE;margin-bottom:12px}
+.scenes p{font-family:var(--serif);font-size:24px;line-height:1.25;color:var(--cream)}
+@media (max-width:1080px){.hero .float.vn{display:none}.scenes{grid-template-columns:1fr;gap:16px}.scenes figure{aspect-ratio:4/5}}
+@media (max-width:760px){
+  .hero{display:block;min-height:0}
+  .hero .bg{height:470px;object-position:74% 40%;animation:none}
+  .hero .shade{bottom:auto;height:470px;background:linear-gradient(0deg,rgba(20,24,43,1) 0%,rgba(20,24,43,.6) 22%,rgba(20,24,43,0) 50%),linear-gradient(180deg,rgba(20,24,43,.55) 0%,rgba(20,24,43,0) 22%)}
+  .hero .inner{padding-top:420px;padding-bottom:56px}
+  .hero h1{font-size:clamp(44px,12vw,60px);margin:22px 0 20px}
+  .hero .lead{font-size:17px;margin-bottom:30px}
+  .hero .ctas .btn{flex:1 1 100%;justify-content:center}
+  .nav .btn{box-shadow:inset 0 0 0 1px rgba(244,239,230,.7)}
+  .scenes p{font-size:22px}
 }
 </style>
 </head>
 <body id="top">
 
-<header class="top">
-  <div class="bar">
-    <nav><a href="#heirloom">The book</a><a href="#try">How it works</a><a href="#legacy">Our promise</a></nav>
-    <a class="logo" href="#top" aria-label="Heartloom Life Stories home"><img src="images/wordmark-bone.svg" alt="Heartloom"><span>Life Stories</span></a>
-    <div class="right"><a class="hide-m" href="#pricing" style="text-decoration:none">Pricing</a><a class="begin" href="#waitlist">Join the waitlist</a></div>
+<header class="nav" id="nav">
+  <div class="wrap in">
+    <nav class="links" aria-label="Main"><a href="#how">How it works</a><a href="#book">The book</a><a href="#pricing">Pricing</a><a href="/gift/">Gifting</a></nav>
+    <a class="logo" href="#top" aria-label="Heartloom Life Stories home"><img class="wm-bone" src="images/wordmark-bone.svg" alt="Heartloom"><img class="wm-ink" src="images/wordmark-ink.svg" alt=""><span>Life Stories</span></a>
+    <div class="right"><a class="btn" href="#waitlist">Join the waitlist</a></div>
   </div>
 </header>
 
 <section class="hero">
-  <img class="bg" src="images/hero-mum-dad.jpg" alt="A midnight linen Heartloom book titled Mum &amp; Dad, The Story of Us, with their 1960s wedding photograph on the cover, resting on an oak table in morning light">
-  <div class="inner">
-    <div class="eyebrow" style="color:#E7E3DC">A life, kept for generations</div>
-    <h1>We weave the stories of a life into something your family can hold, hear, and hand down.</h1>
-    <a class="btn light" href="#waitlist">Join the waitlist</a>
-    <div class="note">Launching soon · Be first to know, and first in line</div>
+  <img class="bg" src="images/hero-cinematic.jpg" alt="A daughter laughing with her father on a Queensland verandah at golden hour as he tells a story, a midnight linen Heartloom book on the table beside them" width="2400" height="1350" fetchpriority="high">
+  <div class="shade"></div>
+  <div class="wrap inner">
+    <a class="pill" href="#founding"><span class="dot"></span>Founding offer · 50% off for the first five families</a>
+    <h1>The stories you grew up on. <em>In their voice. Forever.</em></h1>
+    <p class="lead">Heartloom Life Stories captures the people you love in their own words and their own voice, then binds it all into a linen heirloom where every chapter can still be heard.</p>
+    <div class="ctas">
+      <a class="btn light" href="#waitlist">Join the waitlist</a>
+      <a class="link" href="#dream">See how it unfolds</a>
+    </div>
+    <div class="fine"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg>Opening January 2027</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg>From A$199, no subscription</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg>Free delivery in Australia</span></div>
+  </div>
+  <div class="float vn" aria-hidden="true">
+    <span class="play"></span>
+    <div><div class="who">Dad · chapter seven</div><div class="wv"><i style="height:8px"></i><i style="height:16px"></i><i style="height:22px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:9px"></i><i style="height:20px"></i><i style="height:14px"></i><i style="height:7px"></i><i style="height:17px"></i><i style="height:11px"></i><i style="height:19px"></i><i style="height:8px"></i></div></div>
+    <div class="q">“So there I was, nineteen, a Kombi and forty dollars…”</div>
   </div>
 </section>
 
-<div class="marquee" aria-label="Occasions to give Heartloom">
-  <div class="track"><ul><li>For Christmas</li><li>For Mother’s Day</li><li>For Father’s Day</li><li>For a 90th birthday</li><li>For a golden anniversary</li><li>For a new grandparent</li><li>For their retirement</li><li>For Lunar New Year</li><li>For Diwali</li><li>For Eid</li><li>For a wedding</li><li>For a new baby</li><li>For the day they arrived in Australia</li><li>For ANZAC Day</li><li>For a 70th birthday</li><li>For the family reunion</li><li>For yourself</li><li>Just because</li></ul><ul aria-hidden="true"><li>For Christmas</li><li>For Mother’s Day</li><li>For Father’s Day</li><li>For a 90th birthday</li><li>For a golden anniversary</li><li>For a new grandparent</li><li>For their retirement</li><li>For Lunar New Year</li><li>For Diwali</li><li>For Eid</li><li>For a wedding</li><li>For a new baby</li><li>For the day they arrived in Australia</li><li>For ANZAC Day</li><li>For a 70th birthday</li><li>For the family reunion</li><li>For yourself</li><li>Just because</li></ul></div>
+<div class="ticker" aria-label="Occasions to give Heartloom">
+  <div class="track"><ul><li>For Christmas</li><li>Mother’s Day</li><li>Father’s Day</li><li>Their 60th</li><li>Their 70th</li><li>A new grandparent</li><li>Retirement</li><li>Lunar New Year</li><li>Diwali</li><li>Eid</li><li>Your wedding</li><li>A new baby</li><li>Citizenship day</li><li>The family reunion</li><li>Just because</li></ul><ul aria-hidden="true"><li>For Christmas</li><li>Mother’s Day</li><li>Father’s Day</li><li>Their 60th</li><li>Their 70th</li><li>A new grandparent</li><li>Retirement</li><li>Lunar New Year</li><li>Diwali</li><li>Eid</li><li>Your wedding</li><li>A new baby</li><li>Citizenship day</li><li>The family reunion</li><li>Just because</li></ul></div>
 </div>
 
-<section class="statement">
+
+<section class="dream" id="dream">
   <div class="wrap">
-    <img src="images/crest-ink.svg" alt="">
-    <p class="q">One day, someone in your family will ask, <em>“What were they really like?”</em></p>
-    <p class="s">Heartloom guides you, or someone you love, to tell a life story in their own words and their own voice. Then we keep it for their children, their grandchildren and every generation after.</p>
-    <div class="mission">
-      <div class="eyebrow">Why Heartloom</div>
-      <p>Heart, for the stories that matter most. Loom, for the care we take weaving them together.</p>
+    <div class="sec-head rv">
+      <div><div class="kicker">Picture this</div><h2 style="margin-top:18px">One gift. A year of stories. <em>A lifetime of listening.</em></h2></div>
+      <p class="lead">This is what a Heartloom feels like, from the morning it’s unwrapped to the night the whole family hears it together.</p>
+    </div>
+    <div class="scenes">
+      <figure class="rv"><img loading="lazy" src="images/gift-christmas.jpg" alt="A son giving his dad a Heartloom gift box at a sunny backyard Christmas lunch" width="2000" height="1125" style="object-position:66% 50%"><figcaption><span class="when">Christmas Day</span><p>Dad lifts the lid on a midnight box. Inside, an invitation to tell his story, whenever and however he likes.</p></figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="images/voice-note-cafe.jpg" alt="A woman laughing as she records a voice note in a bright café" width="1200" height="1500"><figcaption><span class="when">A Tuesday in March</span><p>Mum answers this week’s question by voice note over a flat white. Forty minutes on how she met Dad. Nobody had ever asked.</p></figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="images/scan-beach.jpg" alt="A grandfather and granddaughter laughing as they scan a page of the book" width="1200" height="1500"><figcaption><span class="when">The next summer</span><p>The book arrives. Mia scans chapter seven and hears Pop tell it himself, while he sits beside her pretending not to be proud.</p></figcaption></figure>
     </div>
   </div>
 </section>
-
-<section class="on-dark" id="legacy">
-  <div class="wrap">
-    <div class="eyebrow">A legacy, not just a book</div>
-    <h2 style="margin-top:22px;max-width:900px">Let them be known by generations they’ll never meet.</h2>
-    <div class="timeline">
-      <div><img src="images/legacy-2026-nonna.jpg" alt="Watercolour of a smiling Nonna at her kitchen table, hand on an old photo album, a ship at the pier through the window" width="1200" height="800" loading="lazy" decoding="async"><div class="yr">2026</div><p>Nonna, 84, tells the story of the ship that brought her to Melbourne.</p></div>
-      <div><img src="images/legacy-2041-wedding.jpg" alt="Watercolour of a bride reading aloud from a linen book at her wedding" width="1200" height="800" loading="lazy" decoding="async"><div class="yr">2041</div><p>Her granddaughter reads Chapter VII aloud at her wedding.</p></div>
-      <div><img src="images/legacy-2063-listening.jpg" alt="Watercolour of a young man scanning a page of the book with his phone and smiling as he listens" width="1200" height="800" loading="lazy" decoding="async"><div class="yr">2063</div><p>A great-grandson scans the page and hears her laugh for the first time.</p></div>
-      <div><img src="images/legacy-2090-children.jpg" alt="Watercolour of children gathered around the book with their mother, the sea behind them" width="1200" height="800" loading="lazy" decoding="async"><div class="yr">2090</div><p>Her great-great-grandchildren learn where they come from.</p></div>
-    </div>
-    <p class="swipe-m" aria-hidden="true">Swipe through the years →</p>
-    <div class="promise">
-      <div><svg class="pi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="25" r="18"/><circle cx="24" cy="25" r="15.5" stroke-width=".6"/><path fill="currentColor" stroke="none" d="M24 1.6Q24 4.2 26.6 4.2Q24 4.2 24 6.800000000000001Q24 4.2 21.4 4.2Q24 4.2 24 1.6Z"/><path d="M17.5 22.5v5M20.5 19v12M23.5 16.5v17M26.5 20v10M29.5 22v6M32.5 24.2v1.6M14.5 24.2v1.6"/></svg><div class="eyebrow">The Archive</div><h3>Their voice, kept for generations</h3><p>Every recording, photo and word, held safely for your family. The codes in the book keep playing them, decade after decade.</p></div>
-      <div><svg class="pi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="25" r="18"/><circle cx="24" cy="25" r="15.5" stroke-width=".6"/><path fill="currentColor" stroke="none" d="M24 1.6Q24 4.2 26.6 4.2Q24 4.2 24 6.800000000000001Q24 4.2 21.4 4.2Q24 4.2 24 1.6Z"/><circle cx="17" cy="25" r="4.2"/><path fill="currentColor" stroke="none" d="M17 23.2Q17 25 18.8 25Q17 25 17 26.8Q17 25 15.2 25Q17 25 17 23.2Z"/><path d="M21.2 25H34M31.5 25v3.4M34 25v2.4M28.8 25v2"/></svg><div class="eyebrow">The Legacy Promise</div><h3>Yours, never ours</h3><p>Download everything whenever you like. And if Heartloom ever closed, we’d send your family the complete archive first.</p></div>
-      <div><svg class="pi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="25" r="18"/><circle cx="24" cy="25" r="15.5" stroke-width=".6"/><path fill="currentColor" stroke="none" d="M24 1.6Q24 4.2 26.6 4.2Q24 4.2 24 6.800000000000001Q24 4.2 21.4 4.2Q24 4.2 24 1.6Z"/><path d="M24 37c-2.5-2.5 2.5-5 0-8s2.5-4.5 0-7.5"/><path d="M24 21.5c0-3.5-4-4-6.5-7.5M24 21.5c0-3.5 4-4 6.5-7.5M24 21.5V12.5"/><circle cx="17.3" cy="13.6" r="1" fill="currentColor"/><circle cx="30.7" cy="13.6" r="1" fill="currentColor"/><circle cx="24" cy="12" r="1" fill="currentColor"/></svg><div class="eyebrow">A living thread</div><h3>Every generation adds a chapter</h3><p>Children and grandchildren can add their own, and every new branch of the family can have its own copy.</p></div>
-      <div><svg class="pi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="25" r="18"/><circle cx="24" cy="25" r="15.5" stroke-width=".6"/><path fill="currentColor" stroke="none" d="M24 1.6Q24 4.2 26.6 4.2Q24 4.2 24 6.800000000000001Q24 4.2 21.4 4.2Q24 4.2 24 1.6Z"/><rect x="14" y="19" width="20" height="13.5" rx=".4"/><path d="M14 19.4l10 7.6 10-7.6"/><circle cx="24" cy="27" r="3.2" fill="var(--ink)"/><path fill="currentColor" stroke="none" d="M24 25.3Q24 27 25.7 27Q24 27 24 28.7Q24 27 22.3 27Q24 27 24 25.3Z"/></svg><div class="eyebrow">The final chapter</div><h3>A letter to the ones they’ll never meet</h3><p>Every Heartloom closes with a letter, in their own voice, to the generations still to come.</p></div>
-    </div>
-    <p class="swipe-m" aria-hidden="true">Swipe for more →</p>
-  </div>
-</section>
-
-<section id="heirloom" style="padding-bottom:120px">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="eyebrow">The heirloom</div><h2 style="margin-top:22px">Something to hold today.<br>Something to inherit tomorrow.</h2></div>
-      <p class="lead">A linen-bound A5 hardcover with their stories, their photographs and their voice inside every chapter. Made to be read aloud, worn soft and passed down.</p>
-    </div>
-  </div>
-  <div class="gallery">
-    <figure><img loading="lazy" src="images/gift-box.jpg" alt="A midnight gift box embossed with the Heartloom crest, holding a linen book in tissue"><figcaption>Presented in a crested gift box</figcaption></figure>
-    <figure><img loading="lazy" src="images/book-trio.jpg" alt="Three Heartloom books in midnight, bone and stone linen"><figcaption>Midnight, Bone &amp; Stone linen</figcaption></figure>
-    <figure><img loading="lazy" src="images/book-photo-cover.jpg" alt="A bone linen Heartloom book with a 1960s wedding photograph on the cover"><figcaption>A treasured photograph on the cover</figcaption></figure>
-    <figure><img loading="lazy" src="images/book-open.jpg" alt="A Heartloom book open on a kitchen bench beside a watercolour of a cottage"><figcaption>Their words, beautifully set</figcaption></figure>
-    <figure><img loading="lazy" src="images/book-scan.jpg" alt="A man scanning a chapter of a Heartloom book with his phone to hear the recording"><figcaption>Scan a chapter, hear their voice</figcaption></figure>
-  </div>
-  <div class="swipe">Scroll to see more →</div>
-  <div class="wrap">
-    <div class="specs">
-      <div class="intro">
-        <div class="eyebrow">The details</div>
-        <h3>Made to be held, read aloud and handed down</h3>
-        <p>Every Heartloom is bound to order and read by a real person before it reaches you, so it feels as considered as the life inside it.</p>
-        <div class="linens"><span><i style="background-color:#14182B"></i>Midnight</span><span><i style="background-color:#F1EADD"></i>Bone</span><span><i style="background-color:#D9CFBF"></i>Stone</span></div>
-        <div class="box">In a crested midnight gift box<br>Free delivery in Australia</div>
-      </div>
-      <div class="grid">
-        <div><svg class="si" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="11" y="6" width="18" height="26" rx=".6"/><path d="M13.5 6v26"/><path d="M7 6v26M6 6h2M6 32h2M11 36h18M11 35v2M29 35v2" stroke-width=".7"/></svg><strong>A5 hardcover</strong><span>148 × 210 mm. Sized to rest in two hands, and to post to family anywhere.</span></div>
-        <div><svg class="si" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="24" height="24" rx=".6"/><path d="M8 14h24M8 20h24M8 26h24M14 8v24M20 8v24M26 8v24" stroke-width=".55"/></svg><strong>Linen bookcloth</strong><span>A soft, woven cover in Midnight, Bone or Stone that only grows lovelier with use.</span></div>
-        <div><svg class="si" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="21" r="14"/><circle cx="20" cy="21" r="11.8" stroke-width=".6"/><path fill="currentColor" stroke="none" d="M20 2Q20 4 22 4Q20 4 20 6Q20 4 18 4Q20 4 20 2Z"/><path d="M16 15v12M24 15v12M14.6 15h3M14.6 27h3M22.6 15h3M22.6 27h3M16 21.2c2.5-1.6 5.5 1.6 8 0"/></svg><strong>Foil-stamped crest</strong><span>Their title and the Heartloom crest, pressed in silver or midnight foil.</span></div>
-        <div><svg class="si" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12c4-2 8-2 12 0 4-2 8-2 12 0v18c-4-2-8-2-12 0-4-2-8-2-12 0z"/><path d="M20 12v18"/><path d="M11 17c2.5-.8 4.5-.8 6 0M11 21c2.5-.8 4.5-.8 6 0M23 17c1.5-.8 3.5-.8 6 0M23 21c1.5-.8 3.5-.8 6 0" stroke-width=".7"/></svg><strong>Up to 200 pages</strong><span>Thick, cream archival paper, made to be turned for generations.</span></div>
-        <div><svg class="si" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 17v6M14.5 13v14M18 10v20M21.5 14v12M25 17v6M28.5 19v2"/></svg><strong>Their voice, inside</strong><span>A code beside every story plays the original recording, in their own voice.</span></div>
-        <div><svg class="si" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="5" width="20" height="27" rx=".6"/><path d="M12.5 5v27"/><path d="M22 5v31l2.2-2.4 2.2 2.4V5" /></svg><strong>Ribbon &amp; photo</strong><span>A ribbon marker to keep their place, and a treasured photograph on the cover if you wish.</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="on-dark" style="padding:0">
-  <div class="final" style="min-height:0">
-    <img loading="lazy" src="images/nonna-kitchen.jpg" alt="A grandmother and her granddaughter laughing over an old photo album at the kitchen table" style="min-height:560px">
-    <div class="txt">
-      <div class="eyebrow">Their story, their voice</div>
-      <h2 style="margin:22px 0 26px;font-size:clamp(36px,4vw,56px)">Every chapter can still be heard.</h2>
-      <p class="lead">Beside each story sits a small code. Scan it, and you’ll hear them tell it: the pauses, the laughter, the way they said your name.</p>
-    </div>
-  </div>
-</section>
-
-<section id="app">
-  <div class="wrap split">
-    <div>
-      <div class="eyebrow">The Heartloom app</div>
-      <h2 style="margin:22px 0 26px">Your whole story, in the palm of your hand.</h2>
-      <p class="lead">Talk whenever a memory comes back. Tidy the words, add the photographs, invite the family, and watch the book take shape.</p>
-      <ul class="feat">
-        <li><b>Speak</b><span>Tap record and simply talk, in English or your first language.</span></li>
-        <li><b>Shape</b><span>Edit a word, move a chapter, add the part you forgot. You approve every page.</span></li>
-        <li><b>Picture</b><span>Photograph old prints straight from the album, or begin with one and we’ll ask what was happening. We restore them for the book.</span></li>
-        <li><b>Share</b><span>Invite as much of the family as you like to listen to each new story, send a question, or add a memory of their own.</span></li>
-      </ul>
-      <div class="stores"><img src="images/app-icon.svg" alt="Heartloom app icon"><span>App Store · coming soon<br>Google Play · coming soon</span></div>
-    </div>
-    <div class="phones" aria-label="Heartloom app screens">
-      <div class="phone"><div class="screen"><div class="k">This week’s question</div><div class="t">What do you remember about your first home?</div><div class="card">“Papà painted the front door green, because it reminded him of home…”</div><div class="wave"><i style="height:10px"></i><i style="height:20px"></i><i style="height:14px"></i><i style="height:26px"></i><i style="height:12px"></i><i style="height:22px"></i><i style="height:8px"></i><i style="height:18px"></i><i style="height:11px"></i></div><div class="rec"><i></i></div><div class="k" style="text-align:center">Recording · 3:42</div></div></div>
-      <div class="phone"><div class="screen"><div class="k">Chapter III</div><div class="t">The green front door</div><div style="font-family:var(--serif);font-size:13px;line-height:1.5">It was a little fibro house in Brunswick. Papà painted the front door green because it reminded him of the house in Calabria.</div><img src="images/house.jpg" alt="" style="width:100%;aspect-ratio:4/3;object-fit:cover"><div class="k">Painted from her memory</div></div></div>
-      <div class="phone"><div class="screen"><img src="images/monogram-ink.svg" alt="" style="width:46px"><div class="t">Nonna’s book</div><div class="k">14 stories · 38 photographs</div><div class="tiles"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="card"><b style="font-weight:500;color:var(--ink)">Aunty Maria</b> added a memory: “I remember that door!”</div><div class="card"><b style="font-weight:500;color:var(--ink)">Luca, 9</b> asked: “Nonna, what games did you play?”</div></div></div>
-    </div>
-  </div>
-</section>
-
-<hr class="rule">
 
 <section>
-  <div class="wrap callimg">
-    <img loading="lazy" src="images/phone-call.jpg" alt="An older woman laughing as she talks on the phone at her kitchen table">
-    <div>
-      <div class="eyebrow">Tell it your way</div>
-      <h2 style="margin:22px 0 26px;font-size:clamp(36px,4vw,56px)">Rather talk it through? Simply pick up the phone.</h2>
-      <p class="lead">Clare and every tool are here for you 24/7, so you add to your story on your own schedule, in your own way. However it’s told, every story finds its way into the same book. Nothing to download unless you’d like to.</p>
+  <div class="wrap qs">
+    <div class="rv">
+      <div class="kicker">The conversation you keep meaning to have</div>
+      <h2 style="margin-top:18px">You know the highlights. <em>Not the whole story.</em></h2>
+      <p class="lead">Where they grew up. Who they were at 21. The job they hated, the trip that changed everything, the time they nearly moved to London. It never quite comes up over Sunday lunch, so Heartloom asks for you.</p>
     </div>
-  </div>
-  <div class="wrap">
-    <div class="ways">
-      <div class="lead-way"><span class="tag">Most loved</span><h3>Meet Clare, your AI biographer</h3><p>Clare calls at a time that suits, asks thoughtful questions, and follows the threads that matter, all at your pace and never rushed. Then she shapes every answer into chapters, in order, in your own words. You simply talk, day or night, whenever a memory comes back. It even works on a landline.</p></div>
-      <div><h3>Sitting together</h3><p>One person asks the questions from the app, the other tells the stories, and it’s all recorded.</p></div>
-      <div><h3>By text or email</h3><p>Each question arrives as a message. Reply with a voice note whenever it suits. No app, no password.</p></div>
-      <div><h3>At the computer</h3><p>Prefer a keyboard? Write longer chapters at heartloom.com.au, and everything stays in sync.</p></div>
+    <div class="stack rv" aria-label="Example questions">
+      <span>What did you want to be at 21?</span><span>Who was your first love?</span><span>Worst job you ever had?</span><span>What was your first car?</span><span>How did you two really meet?</span><span>What did your parents never know?</span><span>What song takes you straight back?</span><span>What would you tell me at 30?</span>
     </div>
   </div>
 </section>
 
-<section class="on-dark" id="how">
+<section id="how" style="padding-top:0">
   <div class="wrap">
-    <div class="eyebrow">How it works</div>
-    <h2 style="margin-top:22px">We guide every step. You set the pace.</h2>
+    <div class="sec-head rv">
+      <h2>Three steps. <em>Zero homework.</em></h2>
+      <p class="lead">You set it up in minutes. They go at their own pace. Everyone gets a book worth keeping.</p>
+    </div>
     <div class="steps">
-      <div><div class="n">I</div><h3>Choose who’s telling</h3><p style="color:#C9C6BE">Start your own, or give it to someone whose story matters to you.</p></div>
-      <div><div class="n">II</div><h3>Questions, at your pace</h3><p style="color:#C9C6BE">A gentle question each week, or ten in one rainy weekend. No deadlines.</p></div>
-      <div><div class="n">III</div><h3>Shape it together</h3><p style="color:#C9C6BE">Edit the words, add photographs and choose a layout for each chapter.</p></div>
-      <div><div class="n">IV</div><h3>A legacy, bound</h3><p style="color:#C9C6BE">Approve every page, and we bind it in linen, with every story still in their voice.</p></div>
+      <div class="step rv"><span class="n">1</span><h3>Gift it</h3><p>Schedule it to land in their inbox on the day, or print a card to hand over at lunch. You choose who’s telling: a parent, a grandparent, a partner or yourself.</p></div>
+      <div class="step rv"><span class="n">2</span><h3>They talk</h3><p>A good question arrives each week. They answer however suits: a phone call, a voice note, the app, or sitting down with you. No logins, no deadlines.</p></div>
+      <div class="step rv"><span class="n">3</span><h3>You all get the book</h3><p>We tidy the ums (never their words), add the photos and bind it in linen. A code beside every chapter plays their actual voice.</p></div>
     </div>
   </div>
 </section>
 
-<section id="try" style="background:var(--paper)">
+<section id="try">
   <div class="wrap">
-    <div class="eyebrow">See it for yourself</div>
-    <h2 style="margin:22px 0 26px;max-width:900px">Choose a question. Watch it become a chapter.</h2>
+    <div class="kicker">See it for yourself</div>
+    <h2 style="margin:18px 0 22px;max-width:900px">Pick a question. <em>Watch it become a chapter.</em></h2>
     <p class="lead">A question arrives, they simply talk, and their words find their place in the book, with their voice a scan away.</p>
     <div class="try">
       <div>
@@ -562,82 +587,167 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
   </div>
 </section>
 
-<section id="offer">
+<section id="ways">
   <div class="wrap">
-    <div class="eyebrow">What we do for you</div>
-    <h2 style="margin:22px 0 26px;max-width:900px">You bring the memories. We take care of everything else.</h2>
-    <div class="offer">
-      <div><p class="q">“I’ll sound nervous.”</p><h3>Their voice, at its best</h3><p>We gently remove the ums, false starts and background noise. Never re-voiced, never invented: every word is still truly theirs.</p></div>
-      <div><p class="q">“My memories jump all over the place.”</p><h3>A story with a shape</h3><p>Tell it in any order. We arrange it into chapters that flow from childhood to today.</p></div>
-      <div><p class="q">“I’m not a writer.”</p><h3>A written heirloom</h3><p>Every recording becomes beautifully written chapters, in their own words and turns of phrase.</p></div>
-      <div><p class="q">“Our photos are faded.”</p><h3>Photographs, restored</h3><p>We repair colour, scratches and tears, and place each photograph beside the story it belongs to.</p></div>
-      <div><p class="q">“There’s no photo of that place.”</p><h3>Painted from memory</h3><p>An artist-style watercolour, painted from their description, the place and the era.</p></div>
-      <div><p class="q">“I’d rather just talk.”</p><h3>We fit around you</h3><p>A phone call, the app, the computer or an afternoon together, with a real person to help whenever you need one.</p></div>
-      <div><p class="q">“What if we get something wrong?”</p><h3>Nothing prints until you love it</h3><p>Read every page and change as much as you like. A real person proofreads every book before it’s bound.</p></div>
-      <div><p class="q">“It has to feel special to give.”</p><h3>A gift from the first moment</h3><p>Schedule it to arrive by email on the morning of the day, or print a beautiful card to hand over. A crested gift box follows when the book arrives.</p></div>
-      <div><p class="q">“What if it isn’t what we hoped?”</p><h3>Our love-it guarantee</h3><p>If it isn’t something your family will treasure, we’ll put it right or refund you. [GUARANTEE terms]</p></div>
+    <div class="sec-head rv">
+      <h2>However they like to talk, <em>we’re listening.</em></h2>
+      <p class="lead">Every way ends up in the same book. Nothing to download unless they’d like to, and they can switch whenever they want.</p>
     </div>
-    <div class="team">
-      <p>An AI biographer, a sound editor, a photo restorer, an illustrator, a book designer and a bookbinder. Together, in one gift.</p>
-      <a class="btn" href="#waitlist">Join the waitlist</a>
-    </div>
-  </div>
-</section>
-
-<section style="background:var(--paper)">
-  <div class="wrap">
-    <div class="eyebrow">Inside the book</div>
-    <h2 style="margin:22px 0 26px">Every story gets the page it deserves.</h2>
-    <p class="lead">Choose a layout for each chapter, or leave it to us. You’ll see every page before it’s bound.</p>
-    <div class="layouts">
-      <div><div class="spread"><div class="pg"><div class="ttl">The green door</div><div class="ln"></div><div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln"></div><div class="ln" style="width:60%"></div></div><div class="pg"><img loading="lazy" src="images/house.jpg" alt=""></div></div><h3>Story &amp; photograph</h3><p>Their words on the left, a treasured photograph on the right, and a code to hear them tell it.</p></div>
-      <div><div class="spread"><div class="full"><img loading="lazy" src="images/tropea.jpg" alt="A full-spread photograph of a seaside village in a Heartloom book"></div></div><h3>Full-spread picture</h3><p>For the picture that says it all: a wedding day, a first home, the village where it began.</p></div>
-      <div><div class="spread"><div class="pg"><div class="ttl" style="font-style:italic">La porta verde</div><div class="ln"></div><div class="ln"></div><div class="ln" style="width:70%"></div><div class="ln"></div></div><div class="pg"><div class="ttl">The green door</div><div class="ln"></div><div class="ln"></div><div class="ln" style="width:70%"></div><div class="ln"></div></div></div><h3>Two languages</h3><p>Told in their first language, with the English facing it, so every grandchild can read along.</p></div>
-      <div><div class="spread"><div class="pg"><img loading="lazy" src="images/sugo.jpg" alt="A family recipe page with a photograph of Nonna’s Sunday sugo"></div><div class="pg"><div class="ttl">Nonna’s Sunday sugo</div><div class="ln" style="width:50%"></div><div class="ln"></div><div class="ln" style="width:70%"></div><div class="ln"></div></div></div><h3>The family recipe</h3><p>The dish everyone asks for, written down at last, beside a photograph or painting of it.</p></div>
+    <div class="bento">
+      <div class="card clare rv">
+        <div class="call" aria-hidden="true"><small>Incoming call</small><div class="av">C</div><b>Clare from Heartloom</b><small>Tuesday, 10:00 am</small><div class="btns"><i></i><i></i></div></div>
+        <span class="tag">Most loved</span>
+        <h3>Clare calls. <em>They chat.</em></h3>
+        <p>Clare is our AI interviewer, and she always says so. She rings at a time that suits, asks good questions, actually follows up, and never rushes. Works on a landline. Available 24/7 whenever a memory comes back.</p>
+      </div>
+      <div class="card photo cafe rv">
+        <img loading="lazy" src="images/voice-note-cafe.jpg" alt="A woman in her fifties laughing as she records a voice note on her phone in a bright café" width="1200" height="1500">
+        <div class="cap"><span class="wv" aria-hidden="true"><i style="height:8px"></i><i style="height:16px"></i><i style="height:20px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:9px"></i><i style="height:15px"></i></span><span><b>Voice notes by text or email.</b> Each question lands as a message. Reply whenever. No app, no password.</span></div>
+      </div>
+      <div class="card w4 peach rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg></span><h3>The app</h3><p>Record, edit a word, move a chapter, snap old prints straight from the album.</p></div>
+      <div class="card w4 rv"><span class="ic" style="background:var(--sky)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="8.5" r="2.5"/><path d="M3 19c0-3 2.2-5 5-5s5 2 5 5M13.5 19c.2-2.4 1.5-4 3.5-4 2.2 0 4 1.7 4 4"/></svg></span><h3>Sitting together</h3><p>You ask from the app, they tell the story, it’s all recorded. Best done with a cuppa.</p></div>
+      <div class="card w4 sky rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><h3>At the computer</h3><p>Prefer a keyboard? Write longer chapters at heartloom.com.au. Everything stays in sync.</p></div>
     </div>
   </div>
 </section>
 
-<section style="text-align:center">
+<section class="family">
+  <div class="wrap fam">
+    <div class="rv">
+      <div class="kicker">The whole family’s in on it</div>
+      <h2 style="margin:18px 0 22px">Like the family group chat, <em>but worth keeping.</em></h2>
+      <p class="lead">Invite as many of the family as you like, free. Listen as new stories land, send a follow-up question, and add your own memories along the way.</p>
+      <ul class="ticks">
+        <li><span><b>Unlimited family members.</b> Siblings, cousins, the grandkids overseas.</span></li>
+        <li><span><b>Start from a photo.</b> Upload an old snap and we’ll ask what was happening.</span></li>
+        <li><span><b>Private by default.</b> Only the people you invite can listen.</span></li>
+      </ul>
+    </div>
+    <div class="feed rv" aria-label="Example family activity">
+      <div class="post"><span class="av" style="background:var(--peach)">D</span><div class="txt"><b>Dad</b> added a new story<q>The Kombi, the flat tyre and Byron, 1979</q><span class="mini"><span class="p"></span><span class="wv" aria-hidden="true"><i style="height:6px"></i><i style="height:12px"></i><i style="height:16px"></i><i style="height:9px"></i><i style="height:14px"></i><i style="height:7px"></i><i style="height:12px"></i></span><span style="font-size:12px">4:12</span></span></div><time>2m</time></div>
+      <div class="post"><span class="av" style="background:var(--sky)">M</span><div class="txt"><b>Mia, 9</b> asked<q>Pop, did you ever fix the Kombi?</q></div><time>1h</time></div>
+      <div class="post"><span class="av" style="background:var(--sand)">L</span><div class="txt"><b>Aunty Lin</b> added a memory<q>I was in the back seat. He’s leaving out the part with the goat.</q></div><time>3h</time></div>
+      <div class="post"><span class="av" style="background:var(--ink);color:#fff">S</span><div class="txt"><b>Sam</b> added 6 photos to <b>Chapter 4</b></div><time>Yesterday</time></div>
+    </div>
+  </div>
+</section>
+
+<section id="book">
   <div class="wrap">
-    <div class="eyebrow">In the language of their heart</div>
-    <h2 style="margin:22px auto 26px;max-width:900px">Nonna in Italian. Lola in Tagalog. Dadi in Hindi.</h2>
-    <p class="lead" style="margin:0 auto">The best stories are told in the language they were lived in. Heartloom prints a side-by-side translation, so the grandchildren can read every word.</p>
+    <div class="sec-head rv">
+      <h2>A book that earns <em>the coffee table.</em></h2>
+      <p class="lead">Linen-bound, beautifully set, and read by a real person before it’s printed. Made to be picked up, passed around and handed down.</p>
+    </div>
+    <div class="book">
+      <div class="hero-img rv"><img loading="lazy" src="images/book-forty-summers.jpg" alt="A Heartloom book titled Forty Summers in a glossy photo jacket showing Mum and Dad walking on the beach, with a small silver Heartloom seal, beside a phone playing a recording" width="1200" height="1500"></div>
+      <div class="specs rv">
+        <div class="spec"><b>A5 hardcover</b><span>148 × 210 mm. Sized for two hands, and for posting to family anywhere.</span></div>
+        <div class="spec"><b>Up to 200 pages</b><span>Thick, cream archival paper and a ribbon marker.</span></div>
+        <div class="spec"><b>Their voice, inside</b><span>A code beside every story plays the original recording.</span></div>
+        <div class="spec"><b>Optional photo jacket</b><span>Add a glossy jacket with their favourite photograph, their title and a small silver Heartloom seal.</span></div>
+        <div class="spec wide"><div><b>Three linens</b><br><span>Midnight, Bone or Stone, with their title and our seal in silver or midnight foil. Photos inside, restored.</span></div><div class="swatches" aria-label="Linen colours"><i style="background:#14182B" title="Midnight"></i><i style="background:#F1EADD" title="Bone"></i><i style="background:#D9CFBF" title="Stone"></i></div></div>
+        <div class="spec"><b>Gift-boxed</b><span>Arrives in a crested midnight gift box.</span></div>
+        <div class="spec"><b>Free delivery</b><span>Anywhere in Australia. Extra copies A$59.</span></div>
+      </div>
+    </div>
+    <div class="more">
+      <figure class="rv"><div class="ph"><img loading="lazy" src="images/book-linen-where-it-all-began.jpg" alt="A midnight linen Heartloom book with Where It All Began and the Heartloom seal stamped in silver foil, beside its open gift box" width="1200" height="1500"></div><figcaption>Midnight linen, silver foil, crested gift box</figcaption></figure>
+      <figure class="rv"><div class="ph"><img loading="lazy" src="images/book-then-there-were-five.jpg" alt="A Heartloom book titled Two of Us, and Then There Were Five, with a family of five laughing in the backyard on the glossy jacket" width="1200" height="1500"></div><figcaption>With the optional photo jacket</figcaption></figure>
+      <figure class="rv"><div class="ph"><img loading="lazy" src="images/book-with-without-jacket.jpg" alt="Two copies of Forty Summers side by side, one in bone linen with midnight foil, one wearing a glossy beach photo jacket" width="1200" height="1500"></div><figcaption>Linen alone, or add the jacket</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap scan">
+    <div class="ph rv">
+      <img loading="lazy" src="images/scan-beach.jpg" alt="A grandfather and his granddaughter laughing on a beach-house deck as they scan a page of the book with a phone" width="1200" height="1500">
+      <span class="badge"><i></i>Playing Pop’s voice · 2:31</span>
+    </div>
+    <div class="rv">
+      <div class="kicker">Every chapter plays</div>
+      <h2 style="margin:18px 0 22px">Scan the page. <em>Hear the laugh.</em></h2>
+      <p class="lead">Point a phone at the code beside any chapter and they’re right there telling it: the pauses, the punchlines, the way they say your name. Today, and for every generation after.</p>
+      <ul class="ticks">
+        <li><span><b>Never re-voiced.</b> We clean up background noise and the ums. The voice is always theirs.</span></li>
+        <li><span><b>Kept in the Heartloom Archive</b>, so the codes keep playing for decades.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="text-align:center;padding-top:0">
+  <div class="wrap rv">
+    <div class="kicker">In the language they lived it</div>
+    <h2 style="margin:18px auto 22px;max-width:960px">Nonna in Italian. Lola in Tagalog. <em>Bà in Vietnamese.</em></h2>
+    <p class="lead" style="margin:0 auto">The best stories are told in the language they happened in. Heartloom Family prints a side-by-side translation, so the grandkids can read every word.</p>
     <div class="langs"><span>Italiano</span><span>Ελληνικά</span><span>Tiếng Việt</span><span>中文</span><span>हिन्दी</span><span>Tagalog</span><span>العربية</span><span>English</span></div>
   </div>
 </section>
 
-<section class="on-dark" id="pricing">
+<section id="promise" style="padding-top:0">
   <div class="wrap">
-    <div style="text-align:center">
-      <div class="eyebrow">Pricing at launch</div>
-      <h2 style="margin:22px 0 20px">One gift. Remembered for generations.</h2>
-      <p class="lead" style="margin:0 auto">One payment, in Australian dollars. No subscription, no deadline. We’re launching soon: join the waitlist to be first in line.</p>
+    <div class="sec-head rv">
+      <h2>Yours. <em>Properly.</em></h2>
+      <p class="lead">No subscription that lapses. No stories locked away. Here’s what comes with every Heartloom.</p>
+    </div>
+    <div class="promise">
+      <div class="pr rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 10v4M8.5 7v10M12 4.5v15M15.5 8v8M19 10.5v3"/></svg></span><h3>The Archive</h3><p>Every recording, photo and word, kept safe for your family. The codes keep playing, decade after decade.</p></div>
+      <div class="pr rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 19h14"/></svg></span><h3>The Legacy Promise</h3><p>Download everything, any time. And if Heartloom ever closed, your family gets the full archive first.</p></div>
+      <div class="pr rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10M12 10c0-3-3-4-6-6M12 10c0-3 3-4 6-6M12 14c-2-1-4-1-6 0M12 14c2-1 4-1 6 0"/></svg></span><h3>A living thread</h3><p>Kids and grandkids can add their own chapters later, and every branch of the family can have a copy.</p></div>
+      <div class="pr rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg></span><h3>A letter to the future</h3><p>Every book closes with a letter, in their own voice, to the generations still to come.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="offer" id="founding">
+  <div class="wrap offer-in">
+    <div class="seal rv"><img src="images/crest-bone.svg" alt=""><div class="num">5</div><div class="cap">Founding places</div></div>
+    <div class="rv">
+      <div class="kicker">The founding families · Opening January 2027</div>
+      <h2 style="margin:20px 0 24px">The first five families on our waitlist receive <em>50% off.</em></h2>
+      <p class="lead">Heartloom opens in January 2027. Join the waitlist today, and if you’re among the first five, we’ll take half off your order when we open: A$99.50 for Heartloom, or A$174.50 for Heartloom Family.</p>
+      <div class="offer-row"><a class="btn hot" href="#waitlist">Join the waitlist</a><small>Offered in the order families join the waitlist.</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div style="text-align:center;margin-bottom:56px" class="rv">
+      <div class="kicker">Pricing at launch</div>
+      <h2 style="margin:18px 0 20px">One gift. <em>No subscription.</em></h2>
+      <p class="lead" style="margin:0 auto">One payment in Australian dollars, no deadline. Heartloom opens in January 2027, and the first five families on the waitlist receive 50% off.</p>
     </div>
     <div class="plans">
-      <div class="plan">
-        <div class="eyebrow">For one storyteller</div>
-        <h3 style="margin-top:14px">Heartloom</h3>
-        <div class="price">A$199</div>
-        <ul><li>The Heartloom app: speak, write, edit, add photographs</li><li>Up to 12 phone calls with Clare, whenever suits</li><li>Every story kept in their voice, in the Archive</li><li>The whole family invited to listen and ask questions</li><li>A letter to future generations</li><li>One linen hardcover, in a crested gift box</li></ul>
-        <a class="btn light" href="#waitlist">Join the waitlist</a>
+      <div class="plan rv">
+        <div class="who">For one storyteller</div>
+        <h3>Heartloom</h3>
+        <div class="price">A$199<small>one-off</small></div><div class="found">Founding families A$99.50</div>
+        <ul><li>The app: speak, write, edit, add photos</li><li>Up to 12 calls with Clare, whenever suits</li><li>Every story kept in their voice, in the Archive</li><li>Unlimited family members to listen and ask</li><li>A letter to future generations</li><li>One linen hardcover in a crested gift box</li></ul>
+        <a class="btn" href="#waitlist">Join the waitlist</a>
       </div>
-      <div class="plan">
-        <div class="eyebrow">For up to three storytellers</div>
-        <h3 style="margin-top:14px">Heartloom Family</h3>
-        <div class="price">A$349</div>
-        <ul><li>Everything in Heartloom, plus up to 24 calls</li><li>Up to three storytellers in one book</li><li>First-language edition with translation</li><li>Photo restoration included</li><li>Two linen hardcovers, each in a crested gift box</li></ul>
-        <a class="btn light" href="#waitlist">Join the waitlist</a>
+      <div class="plan dark rv">
+        <span class="tag">Best for siblings sharing the gift</span>
+        <div class="who">For up to three storytellers</div>
+        <h3>Heartloom Family</h3>
+        <div class="price">A$349<small style="color:#9EA3BC">one-off</small></div><div class="found">Founding families A$174.50</div>
+        <ul><li>Everything in Heartloom, plus up to 24 calls</li><li>Up to three storytellers in one book</li><li>First-language edition with translation</li><li>Photo restoration included</li><li>Two linen hardcovers, each gift-boxed</li></ul>
+        <a class="btn hot" href="#waitlist">Join the waitlist</a>
       </div>
     </div>
-    <p class="plans-note">The Legacy Promise with every Heartloom · Additional copies A$59 · Free delivery Australia-wide · [GUARANTEE]-day love-it guarantee</p>
+    <p class="plans-note">The Legacy Promise with every Heartloom · Extra copies A$59 · Free delivery Australia-wide · Love-it guarantee</p>
   </div>
 </section>
 
 <section id="faq">
-  <div class="wrap">
-    <div style="text-align:center"><div class="eyebrow">Questions</div><h2 style="margin-top:22px">Questions families ask.</h2></div>
-    <div class="faq">
+  <div class="wrap faqg">
+    <div class="rv">
+      <div class="kicker">Questions</div>
+      <h2 style="margin:18px 0 22px">Good questions. <em>Straight answers.</em></h2>
+      <p class="lead">Not sure where to start? Try our <a href="/questions-to-ask-your-parents/">100 questions to ask your parents</a>, see <a href="/gift/">Heartloom as a gift</a>, or <a href="/storyworth-alternative-australia/">how we compare</a>.</p>
+    </div>
+    <div class="faq rv">
       <details><summary>How long does it take?</summary><p>As long as you like. Some families capture everything over one long weekend; others add a story a week for months. When you’re happy with the book, you choose when it’s bound.</p></details>
       <details><summary>Do I have to use the app?</summary><p>No. Every story can also be told over the phone, recorded while sitting together, or written on a computer. Someone else can add the photographs and finishing touches.</p></details>
       <details><summary>Does it have to be a whole life story?</summary><p>Not at all. Some people capture everything from childhood to today. Others tell one chapter that mattered: the move to Australia, a business they built, years at sea, or how two people met.</p></details>
@@ -648,48 +758,50 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
       <details><summary>Can I give Heartloom as a gift?</summary><p>Yes. Choose the day and we’ll email it to them that morning, or print a card to hand over in person. They begin whenever they’re ready, and the book arrives in a crested gift box.</p></details>
       <details><summary>Can I tell my own story?</summary><p>Of course. Many people begin a Heartloom for themselves: for their children, or for grandchildren not yet born.</p></details>
     </div>
-    <p style="text-align:center;margin-top:44px;color:var(--muted)">Not sure where to begin? Try our <a href="/questions-to-ask-your-parents/">100 questions to ask your parents</a>, or see <a href="/gift/">Heartloom as a gift</a>.</p>
   </div>
 </section>
 
-<section class="on-dark" style="padding:0">
-  <div class="final">
-    <img loading="lazy" src="images/father-book.jpg" alt="A daughter and her father smiling as they turn the pages of a family memoir">
-    <div class="txt">
-      <img src="images/crest-bone.svg" alt="">
-      <div class="eyebrow" id="waitlist" style="scroll-margin-top:40px">The waitlist</div>
-      <h2 style="margin:22px 0 22px">The best time to ask is now.</h2>
-      <p class="lead" style="margin-bottom:34px">Heartloom opens to its first families soon. Join the waitlist and you’ll be first to know, and first in line.</p>
-      <form class="wl" action="https://formsubmit.co/reginal.ram@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="New Heartloom waitlist sign-up">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_next" value="https://heartloom.com.au/#waitlist">
-        <input type="text" name="_honey" class="vh" tabindex="-1" autocomplete="off">
-        <div class="row">
-          <label><span class="vh">First name</span><input type="text" name="name" placeholder="First name" autocomplete="given-name" required></label>
-          <label><span class="vh">Email</span><input type="email" name="email" placeholder="Email address" autocomplete="email" required></label>
-        </div>
-        <label><span class="vh">Who is the story for?</span>
-          <select name="story_for" required>
-            <option value="" disabled selected>Whose story would you like to keep?</option>
-            <option>A parent</option><option>A grandparent</option><option>A partner</option><option>My own story</option><option>Someone else</option>
-          </select>
-        </label>
-        <button class="btn light" type="submit">Join the waitlist</button>
-        <small>We’ll only email you about Heartloom’s launch. Unsubscribe any time.</small>
-      </form>
-      <div class="wl-done" role="status">Thank you. You’re on the list, and we’ll be in touch before anyone else.</div>
-    </div>
+<div class="cta" id="waitlist" style="scroll-margin-top:80px">
+  <div class="ph"><img loading="lazy" src="images/dinner-listening.jpg" alt="A grandmother, her son and granddaughter laughing at a candlelit dinner table as they listen to a chapter of their Heartloom book" width="2400" height="1350" style="object-position:72% 50%"></div>
+  <div class="txt">
+    <div class="kicker">The waitlist</div>
+    <h2 style="margin-top:18px">Start the conversation. <em>We’ll handle the rest.</em></h2>
+    <p class="lead">Heartloom opens in January 2027. Join the waitlist to be first in line, and if you’re among the first five families, your order is half price.</p>
+    <form class="wl" action="https://formsubmit.co/reginal.ram@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New Heartloom waitlist sign-up">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://heartloom.com.au/#waitlist">
+      <input type="text" name="_honey" class="vh" tabindex="-1" autocomplete="off">
+      <div class="row">
+        <label><span class="vh">First name</span><input type="text" name="name" placeholder="First name" autocomplete="given-name" required></label>
+        <label><span class="vh">Email</span><input type="email" name="email" placeholder="Email address" autocomplete="email" required></label>
+      </div>
+      <label><span class="vh">Who is the story for?</span>
+        <select name="story_for" required>
+          <option value="" disabled selected>Whose story would you like to keep?</option>
+          <option>A parent</option><option>A grandparent</option><option>A partner</option><option>My own story</option><option>Someone else</option>
+        </select>
+      </label>
+      <button class="btn hot" type="submit">Join the waitlist</button>
+      <small>We’ll only email you about Heartloom’s launch. Unsubscribe any time.</small>
+    </form>
+    <div class="wl-done" role="status">You’re on the list. We’ll be in touch before we open in January, and let you know if you’re one of our founding five.</div>
   </div>
-</section>
+</div>
 
 <footer>
-  <img class="wm" src="images/wordmark-ink.svg" alt="Heartloom">
-  <div class="tag" style="font-size:11px;color:var(--pewter);margin:-14px 0 30px">Life Stories</div>
-  <p style="font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.4;margin:-8px auto 36px;max-width:520px;padding:0 24px">We weave the stories of a life into something your family can hold, hear, and hand down.</p>
-  <div class="links"><a href="#heirloom">The book</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a><a href="/gift/">Gifting</a><a href="/questions-to-ask-your-parents/">Questions to ask your parents</a><a href="/storyworth-alternative-australia/">Compare</a><a href="mailto:hello@heartloom.com.au">hello@heartloom.com.au</a></div>
-  <small>Made with care in Brisbane, Australia · © 2026 Heartloom</small>
+  <div class="wrap">
+    <div class="in">
+      <div>
+        <img class="wm" src="images/wordmark-ink.svg" alt="Heartloom">
+        <div style="font-size:10px;font-weight:500;letter-spacing:.42em;text-transform:uppercase;color:var(--soft);margin-top:8px">Life Stories</div>
+        <p class="tagl">We weave the stories of a life into something your family can hold, hear, and hand down.</p>
+      </div>
+      <div class="links"><a href="#how">How it works</a><a href="#book">The book</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a><a href="/gift/">Gifting</a><a href="/questions-to-ask-your-parents/">Questions to ask your parents</a><a href="/storyworth-alternative-australia/">Compare</a><a href="mailto:hello@heartloom.com.au">hello@heartloom.com.au</a></div>
+    </div>
+    <small>Heartloom Life Stories · Made in Brisbane, Australia · © 2026 Heartloom</small>
+  </div>
 </footer>
 
 <script>
@@ -753,6 +865,16 @@ document.querySelectorAll('form.wl').forEach(function(f){
   prev.addEventListener('click',function(){go(cur-1);});
   next.addEventListener('click',function(){go(cur+1);});
   fill(0); go(0);
+})();
+</script>
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>40);},{passive:true});
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e);});
 })();
 </script>
 </body>
