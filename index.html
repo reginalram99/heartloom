@@ -264,9 +264,11 @@ section{padding:120px 0}
 .spec.wide span{color:#B9BDD0}
 .swatches{display:flex;gap:10px}
 .swatches i{width:38px;height:38px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
-.book .more{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
-.book .more .ph{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3}
-.book .more .ph img{width:100%;height:100%;object-fit:cover}
+#book .more{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+#book .more figure{margin:0}
+#book .more .ph{border-radius:var(--r);overflow:hidden;aspect-ratio:1/1}
+#book .more figcaption{margin-top:14px;font-size:11px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--soft)}
+#book .more .ph img{width:100%;height:100%;object-fit:cover}
 
 /* languages */
 .langs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:40px}
@@ -366,7 +368,7 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
   .float.vn{left:-6px;bottom:24px;width:236px}
   .float.ch{right:-6px;top:20px}
   .ticker li{font-size:22px}
-  .steps,.promise,.specs,.book .more,.plans{grid-template-columns:1fr}
+  .steps,.promise,.specs,#book .more,.plans{grid-template-columns:1fr}
   .step,.pr{min-height:0}
   .step h3{margin-top:24px}
   
@@ -637,16 +639,20 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
       <p class="lead">Linen-bound, beautifully set, and read by a real person before it’s printed. Made to be picked up, passed around and handed down.</p>
     </div>
     <div class="book">
-      <div class="hero-img rv"><img loading="lazy" src="images/book-flatlay.jpg" alt="A midnight linen Heartloom hardcover on an oak desk beside a phone playing a recording, coffee and family snapshots" width="1200" height="1500"></div>
+      <div class="hero-img rv"><img loading="lazy" src="images/book-jacket-mum-dad.jpg" alt="A Heartloom book in a glossy photo jacket titled Mum &amp; Dad, The Story of Us, with a small silver Heartloom seal, on an oak desk beside a phone playing a recording" width="1200" height="1500"></div>
       <div class="specs rv">
         <div class="spec"><b>A5 hardcover</b><span>148 × 210 mm. Sized for two hands, and for posting to family anywhere.</span></div>
         <div class="spec"><b>Up to 200 pages</b><span>Thick, cream archival paper and a ribbon marker.</span></div>
         <div class="spec"><b>Their voice, inside</b><span>A code beside every story plays the original recording.</span></div>
-        <div class="spec"><b>Photos, restored</b><span>Their snaps, cleaned up, and a cover photo if you’d like.</span></div>
-        <div class="spec wide"><div><b>Three linens</b><br><span>Midnight, Bone or Stone, with a silver or midnight foil title.</span></div><div class="swatches" aria-label="Linen colours"><i style="background:#14182B" title="Midnight"></i><i style="background:#F1EADD" title="Bone"></i><i style="background:#D9CFBF" title="Stone"></i></div></div>
+        <div class="spec"><b>A glossy photo jacket</b><span>Their favourite photograph wraps the cover, with their title and a small silver Heartloom seal.</span></div>
+        <div class="spec wide"><div><b>Linen underneath</b><br><span>Beneath the jacket, Midnight, Bone or Stone linen with a silver foil title. Photos inside, restored.</span></div><div class="swatches" aria-label="Linen colours"><i style="background:#14182B" title="Midnight"></i><i style="background:#F1EADD" title="Bone"></i><i style="background:#D9CFBF" title="Stone"></i></div></div>
         <div class="spec"><b>Gift-boxed</b><span>Arrives in a crested midnight gift box.</span></div>
         <div class="spec"><b>Free delivery</b><span>Anywhere in Australia. Extra copies A$59.</span></div>
       </div>
+    </div>
+    <div class="more">
+      <figure class="rv"><div class="ph"><img loading="lazy" src="images/book-jacket-pop-giftbox.jpg" alt="A Heartloom book titled Pop, A Life in Stories, in a glossy photo jacket beside its open midnight gift box" width="1200" height="1500"></div><figcaption>Presented in a crested midnight gift box</figcaption></figure>
+      <figure class="rv"><div class="ph"><img loading="lazy" src="images/book-jacket-mum.jpg" alt="A Heartloom book titled Mum, In Her Own Words, in a glossy jacket with her photograph on the cover" width="1200" height="1500"></div><figcaption>Their favourite photo, their title, our seal</figcaption></figure>
     </div>
   </div>
 </section>
