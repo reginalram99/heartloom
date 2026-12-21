@@ -485,6 +485,12 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
 #try .bubble.arrive{animation:arrive .7s cubic-bezier(.2,.8,.2,1) both}
 @keyframes arrive{0%{opacity:0;transform:translateY(18px) scale(.96)}60%{opacity:1}100%{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){#try .bubble.arrive{animation:none}}
+/* Every tap shows: buttons press in, and show a small spinner while what they started is on its way. */
+.btn,button{-webkit-tap-highlight-color:transparent}
+.btn:active,.picks button:active,.dnav button:active{transform:translateY(1px) scale(.97);filter:brightness(.92);transition-duration:.05s}
+.btn[aria-busy=true]{cursor:progress;pointer-events:none;opacity:.85}
+.btn[aria-busy=true]::before{content:"";flex:none;display:inline-block;width:14px;height:14px;margin-right:10px;vertical-align:-2px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:hl-spin .7s linear infinite}
+@keyframes hl-spin{to{transform:rotate(360deg)}}
 </style>
 </head>
 <body id="top">
@@ -829,14 +835,25 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
 </footer>
 
 <script>
+// Waitlist: saved by the Heartloom app (in Sydney), which emails hello@. FormSubmit is only a backup.
+// Nothing waits forever: each try gives up after a few seconds, and the button shows it's working.
 document.querySelectorAll('form.wl').forEach(function(f){
+  var b=f.querySelector('button'), label=b.textContent, note=f.querySelector('small'), noteText=note&&note.textContent;
+  function post(url,body,ms){
+    var c=new AbortController(), t=setTimeout(function(){c.abort()},ms);
+    return fetch(url,{method:'POST',body:body,signal:c.signal,headers:{'Accept':'application/json'}})
+      .then(function(r){clearTimeout(t); if(!r.ok)throw 0; return r;});
+  }
   f.addEventListener('submit',function(e){
     e.preventDefault();
-    var b=f.querySelector('button'); b.disabled=true; b.textContent='Sending…';
-    var data=Object.fromEntries(new FormData(f).entries());
-    fetch('https://formsubmit.co/ajax/hello@heartloom.com.au',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
-      .then(function(r){if(!r.ok)throw 0; f.classList.add('sent'); plausible('Waitlist signup');})
-      .catch(function(){b.disabled=false; b.textContent='Join the waitlist'; plausible('Waitlist signup'); f.submit();});
+    if(b.getAttribute('aria-busy')==='true')return;
+    b.setAttribute('aria-busy','true'); b.textContent='Sending'; if(note)note.textContent=noteText;
+    var fd=new FormData(f); fd.append('page',location.pathname);
+    post('https://app.heartloom.com.au/api/waitlist',new URLSearchParams(fd),8000)
+      .catch(function(){return post('https://formsubmit.co/ajax/hello@heartloom.com.au',fd,12000);})
+      .then(function(){f.classList.add('sent'); plausible('Waitlist signup');},
+            function(){if(note)note.textContent='That didn\u2019t go through. Please try again, or email hello@heartloom.com.au.';})
+      .finally(function(){b.removeAttribute('aria-busy'); b.textContent=label;});
   });
 });
 
@@ -911,5 +928,6 @@ document.querySelectorAll('form.wl').forEach(function(f){
   els.forEach(function(e){io.observe(e);});
 })();
 </script>
+<script src="/assets/press.js" defer></script>
 </body>
 </html>
