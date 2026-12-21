@@ -76,3 +76,9 @@ footer small{display:block;margin-top:36px;font-size:13px;color:var(--pewter);le
   article table{font-size:15px}
   article th,article td{padding:12px 6px}
 }
+/* Every tap shows: buttons press in, and show a small spinner while what they started is on its way. */
+.btn,button{-webkit-tap-highlight-color:transparent}
+.btn:active,.picks button:active,.dnav button:active{transform:translateY(1px) scale(.97);filter:brightness(.92);transition-duration:.05s}
+.btn[aria-busy=true]{cursor:progress;pointer-events:none;opacity:.85}
+.btn[aria-busy=true]::before{content:"";flex:none;display:inline-block;width:14px;height:14px;margin-right:10px;vertical-align:-2px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:hl-spin .7s linear infinite}
+@keyframes hl-spin{to{transform:rotate(360deg)}}
