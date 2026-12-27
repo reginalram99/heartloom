@@ -302,6 +302,8 @@ section{padding:120px 0}
 .plan li::before{content:"";width:22px;height:22px;border-radius:50%;margin-top:1px;background:var(--peach) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314182B' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/13px no-repeat}
 .plan.dark li::before{background-color:var(--cream)}
 .plan .btn{margin-top:auto;justify-content:center}
+.plan .shot{display:block;width:calc(100% + 80px);max-width:none;margin:-40px -40px 30px;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 58%}
+.plan h3 .tag{display:inline-block;margin:0 0 0 14px;vertical-align:8px;font-family:var(--sans)}
 .plans-note{text-align:center;margin-top:30px;font-size:15px;color:var(--muted)}
 
 /* faq */
@@ -386,6 +388,7 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
   .book .hero-img{min-height:420px}
   .spec.wide{flex-direction:column;align-items:flex-start}
   .plan,.every{padding:30px}
+  .plan .shot{width:calc(100% + 60px);margin:-30px -30px 26px}
   .every ul{grid-template-columns:1fr}
   .faqg{gap:24px}
   .faq summary{font-size:18px}
@@ -540,6 +543,7 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
   .seal{max-width:170px}.seal .num{font-size:64px}.seal .cap{font-size:7px}.seal img{width:32px}
   .offer-in{gap:32px}
   .plan{padding:26px}
+  .plan .shot{width:calc(100% + 52px);margin:-26px -26px 24px}
   .scan .ph{display:none} /* the same photo is in the scenes above */
 }
 </style>
@@ -547,7 +551,7 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
 <body id="top">
 
 <header class="nav" id="nav">
-  <a class="plaque" href="#founding"><span class="pl-in"><img src="images/monogram-ink.svg" alt=""><span><b>Founding offer</b></span><span class="sep"></span><span class="lg">The first five families on our waitlist receive 50% off</span><span class="sm">First five families · 50% off</span><span class="sep"></span><span class="go">Claim your place</span></span></a>
+  <a class="plaque" href="#founding"><span class="pl-in"><img src="images/monogram-ink.svg" alt=""><span><b>Founding offer</b></span><span class="sep"></span><span class="lg">The first five families to join by 31 January receive 25% off</span><span class="sm">First five · 25% off · To 31 Jan</span><span class="sep"></span><span class="go">Claim your place</span></span></a>
   <div class="wrap in">
     <nav class="links" aria-label="Main"><a href="#how">How it works</a><a href="#book">The book</a><a href="#pricing">Pricing</a><a href="/gift/">Gifting</a></nav>
     <a class="logo" href="#top" aria-label="Heartloom Life Stories home"><img class="wm-bone" src="images/wordmark-bone.svg" alt="Heartloom"><img class="wm-ink" src="images/wordmark-ink.svg" alt=""><span>Life Stories</span></a>
@@ -786,9 +790,9 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
     <div class="seal rv"><img src="images/crest-gold.svg" alt=""><div class="num">5</div><div class="cap">Founding places</div></div>
     <div class="rv">
       <div class="kicker">The founding families · Opening January 2027</div>
-      <h2 style="margin:20px 0 24px">The first five families on our waitlist receive <em>50% off.</em></h2>
-      <p class="lead">Heartloom opens in January 2027. Join the waitlist today, and if you’re among the first five, we’ll take half off when we open, whichever book you choose: Keepsake A$99.50, Classic A$149.50 or Heirloom A$224.50.</p>
-      <div class="offer-row"><a class="btn hot" href="#waitlist">Join the waitlist</a><small>Offered in the order families join the waitlist.</small></div>
+      <h2 style="margin:20px 0 24px">The first five families to join receive <em>25% off.</em></h2>
+      <p class="lead">Heartloom opens in January 2027. Join the waitlist by 31 January 2027, and if you’re among the first five, we’ll take 25% off your order, whichever book you choose: Keepsake A$149.25, Classic A$224.25 or Heirloom A$336.75.</p>
+      <div class="offer-row"><a class="btn hot" href="#waitlist">Join the waitlist</a><small>Offered in the order families join the waitlist, until 31 January 2027.</small></div>
     </div>
   </div>
 </section>
@@ -798,29 +802,31 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
     <div style="text-align:center;margin-bottom:56px" class="rv">
       <div class="kicker">Pricing at launch</div>
       <h2 style="margin:18px 0 20px">One story. <em>Three ways to bind it.</em></h2>
-      <p class="lead" style="margin:0 auto">Every level tells the story the same way. You choose the book it becomes. One payment in Australian dollars, no subscription. Heartloom opens in January 2027, and the first five families on the waitlist receive 50% off.</p>
+      <p class="lead" style="margin:0 auto">Every level tells the story the same way and includes one book. You choose which. One payment in Australian dollars, no subscription. Heartloom opens in January 2027, and the first five families to join the waitlist by 31 January receive 25% off.</p>
     </div>
     <div class="plans">
       <div class="plan rv">
+        <img class="shot" loading="lazy" src="images/level-keepsake.jpg" alt="A Keepsake: a hardcover titled Forty Summers with a beach photo printed across the cover" width="1200" height="1500">
         <div class="who">The photo hardcover</div>
         <h3>Keepsake</h3>
-        <div class="price">A$199<small>one-off</small></div><div class="found">Founding families A$99.50</div>
-        <ul><li>A5 hardcover with their favourite photo printed across the cover</li><li>Up to 200 pages, in colour</li><li>Extra copies A$89</li></ul>
+        <div class="price">A$199<small>one-off</small></div><div class="found">Founding families A$149.25</div>
+        <ul><li>One A5 hardcover with their favourite photo printed across the cover</li><li>Up to 200 pages, in colour</li><li>Extra copies A$89</li></ul>
         <a class="btn" href="#waitlist">Join the waitlist</a>
       </div>
       <div class="plan dark rv">
-        <span class="tag">Our pick</span>
+        <img class="shot" loading="lazy" src="images/level-classic.jpg" alt="A Classic: a midnight linen hardcover in a glossy photo jacket titled Forty Summers" width="1200" height="1500">
         <div class="who">Linen with a photo jacket</div>
-        <h3>Classic</h3>
-        <div class="price">A$299<small style="color:#9EA3BC">one-off</small></div><div class="found">Founding families A$149.50</div>
-        <ul><li>A5 linen hardcover</li><li>A glossy jacket with their favourite photo and title</li><li>Up to 200 pages, in colour</li><li>Extra copies A$149</li></ul>
+        <h3>Classic<span class="tag">Our pick</span></h3>
+        <div class="price">A$299<small style="color:#9EA3BC">one-off</small></div><div class="found">Founding families A$224.25</div>
+        <ul><li>One A5 linen hardcover</li><li>A glossy jacket with their favourite photo and title</li><li>Up to 200 pages, in colour</li><li>Extra copies A$149</li></ul>
         <a class="btn hot" href="#waitlist">Join the waitlist</a>
       </div>
       <div class="plan rv">
+        <img class="shot" loading="lazy" src="images/level-heirloom.jpg" alt="An Heirloom: a midnight linen hardcover with Forty Summers in silver foil, beside its open gift box" width="1200" height="1500">
         <div class="who">Bound to be handed down</div>
         <h3>Heirloom</h3>
-        <div class="price">A$449<small>one-off</small></div><div class="found">Founding families A$224.50</div>
-        <ul><li>Sewn linen hardcover in Midnight, Bone or Stone</li><li>Their title and our seal in silver or midnight foil</li><li>Cream archival paper and a ribbon marker</li><li>A crested midnight gift box</li><li>Extra copies A$249, without the box</li></ul>
+        <div class="price">A$449<small>one-off</small></div><div class="found">Founding families A$336.75</div>
+        <ul><li>One sewn A5 linen hardcover in Midnight, Bone or Stone</li><li>Their title and our seal in silver or midnight foil</li><li>Cream archival paper and a ribbon marker</li><li>A crested midnight gift box</li><li>Extra copies A$249, without the box</li></ul>
         <a class="btn" href="#waitlist">Join the waitlist</a>
       </div>
     </div>
@@ -862,7 +868,7 @@ footer small{display:block;margin-top:56px;padding-top:24px;border-top:1px solid
   <div class="txt">
     <div class="kicker">The waitlist</div>
     <h2 style="margin-top:18px">Start the conversation. <em>We’ll handle the rest.</em></h2>
-    <p class="lead">Heartloom opens in January 2027. Join the waitlist to be first in line, and if you’re among the first five families, your order is half price.</p>
+    <p class="lead">Heartloom opens in January 2027. Join the waitlist to be first in line, and if you’re among the first five families to join by 31 January 2027, you’ll receive 25% off your order.</p>
     <form class="wl" action="https://formsubmit.co/hello@heartloom.com.au" method="POST">
       <input type="hidden" name="_subject" value="New Heartloom waitlist sign-up">
       <input type="hidden" name="_template" value="table">
